@@ -67,6 +67,32 @@ FLOWS: list[tuple[str, list[str]]] = [
         "Find me full stack developers with React and Node.js, 3+ years",
         "Generate interview questions for Jane",
     ]),
+    ("DevOps / cloud hiring with strict requirements", [
+        "Find candidates with AWS, Terraform and Docker, 5+ years",
+        "Also need Kubernetes",
+        "Give me the final recommendation",
+    ]),
+    ("Data engineering search and side-by-side comparison", [
+        "Find data engineers with Python, SQL and AWS, 4+ years",
+        "Compare the top 3 matches side by side",
+        "Show the report for the top candidate",
+    ]),
+    ("Loosening requirements when no one fits", [
+        "Find candidates with Kubernetes, Machine Learning and Java, 12+ years",
+        "Drop the experience bar to 3 years",
+        "Make Java nice to have",
+    ]),
+    ("Named-candidate deep dive and interview prep", [
+        "Find me candidates with Python and 3+ years experience",
+        "Show the report for John Smith",
+        "Generate interview questions for John",
+        "Why did John rank higher than Jane?",
+    ]),
+    ("Frontend search, improvement advice and help", [
+        "Find frontend developers with React, TypeScript and CSS, 3+ years",
+        "How can the borderline candidates improve?",
+        "help",
+    ]),
 ]
 
 
