@@ -1,8 +1,8 @@
 # State machine
 
-![State machine](diagrams/state_machine.png)
+<img src="diagrams/state_machine.png" alt="State machine" width="480">
 
-Source: [diagrams/state_machine.mmd](diagrams/state_machine.mmd) (hand-curated Mermaid, rendered to [diagrams/state_machine.png](diagrams/state_machine.png) with `npx @mermaid-js/mermaid-cli -i state_machine.mmd -o state_machine.png -s 2 -b white`). `python scripts/export_diagram.py` writes the raw graph from the compiled LangGraph to `diagrams/state_machine.generated.mmd` so the two can be compared. Dotted edges are the shortcuts that skip the search pipeline.
+Source: [diagrams/state_machine.mmd](diagrams/state_machine.mmd) (hand-curated Mermaid, rendered to [diagrams/state_machine.png](diagrams/state_machine.png) with `npx @mermaid-js/mermaid-cli -i state_machine.mmd -o state_machine.png -s 1 -b white`). `python scripts/export_diagram.py` writes the raw graph from the compiled LangGraph to `diagrams/state_machine.generated.mmd` so the two can be compared. Dotted edges are the shortcuts that skip the search pipeline.
 
 Colour key: blue = intent routing, teal = requirement parsing, green = the three screening rounds, purple = report, pink = reply composition.
 
