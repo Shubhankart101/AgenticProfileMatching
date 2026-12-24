@@ -1,0 +1,8 @@
+.git
+.github
+docs
+infra
+pipelines
+tests
+__pycache__
+*.md

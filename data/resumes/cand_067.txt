@@ -1,0 +1,14 @@
+Name: Logan Bose
+Title: Lead Backend Engineer
+Experience: 10 years
+Location: Delhi
+Education: M.Tech Computer Science
+Skills: SQL, PostgreSQL, Kubernetes, Docker, AWS
+Summary: Backend Engineer with 10 years of experience in SQL, PostgreSQL, Kubernetes.
+
+Work History:
+- Lead Backend Engineer, Stark Labs (2021-2025): delivered production features using AWS, SQL, Docker
+- Lead Backend Engineer, Soylent (2020-2021): delivered production features using Docker, Kubernetes, SQL
+- Lead Backend Engineer, Globex (2018-2020): delivered production features using Docker, SQL
+- Lead Backend Engineer, Umbrella (2016-2018): delivered production features using PostgreSQL, AWS, Docker
+- Lead Backend Engineer, Soylent (2015-2016): delivered production features using SQL, Kubernetes, AWS

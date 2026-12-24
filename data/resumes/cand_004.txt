@@ -1,0 +1,14 @@
+Name: Priya Garcia
+Title: Lead Full Stack Engineer
+Experience: 12 years
+Location: Delhi
+Education: M.S. Data Science
+Skills: Node.js, JavaScript, SQL, MongoDB, GraphQL, AWS
+Summary: Full Stack Engineer with 12 years of experience in Node.js, JavaScript, SQL.
+
+Work History:
+- Lead Full Stack Engineer, Stark Labs (2021-2025): delivered production features using AWS, GraphQL, JavaScript
+- Lead Full Stack Engineer, Wayne Tech (2020-2021): delivered production features using Node.js, SQL
+- Lead Full Stack Engineer, Stark Labs (2017-2020): delivered production features using JavaScript, GraphQL
+- Lead Full Stack Engineer, Hooli (2015-2017): delivered production features using MongoDB, AWS, JavaScript
+- Lead Full Stack Engineer, Soylent (2013-2015): delivered production features using AWS, GraphQL

@@ -1,0 +1,16 @@
+Name: Uma Bose
+Title: Lead Backend Engineer
+Experience: 11 years
+Location: Remote
+Education: MCA
+Skills: Python, SQL, PostgreSQL, FastAPI, Docker, Flask
+Summary: Backend Engineer with 11 years of experience in Python, SQL, PostgreSQL.
+
+Work History:
+- Lead Backend Engineer, Hooli (2024-2025): delivered production features using Flask, FastAPI, SQL
+- Lead Backend Engineer, Wayne Tech (2022-2024): delivered production features using Flask, SQL, FastAPI
+- Lead Backend Engineer, Soylent (2021-2022): delivered production features using Docker, FastAPI, Flask
+- Lead Backend Engineer, Cyberdyne (2017-2021): delivered production features using PostgreSQL, Docker
+- Lead Backend Engineer, Initech (2016-2017): delivered production features using SQL, PostgreSQL
+- Lead Backend Engineer, Acme (2015-2016): delivered production features using PostgreSQL, FastAPI, Python
+- Lead Backend Engineer, Vandelay (2014-2015): delivered production features using SQL, Docker, Flask

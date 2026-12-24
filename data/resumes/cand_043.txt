@@ -1,0 +1,10 @@
+Name: Yash Brown
+Title: Full Stack Engineer
+Experience: 4 years
+Location: Mumbai
+Education: M.S. Data Science
+Skills: React, SQL, Docker, GraphQL, TypeScript
+Summary: Full Stack Engineer with 4 years of experience in React, SQL, Docker.
+
+Work History:
+- Full Stack Engineer, Globex (2021-2025): delivered production features using SQL, React, TypeScript

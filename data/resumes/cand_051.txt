@@ -1,0 +1,14 @@
+Name: Omar Chopra
+Title: Lead ML Engineer
+Experience: 11 years
+Location: London
+Education: MCA
+Skills: Python, PyTorch, NLP
+Summary: ML Engineer with 11 years of experience in Python, PyTorch, NLP.
+
+Work History:
+- Lead ML Engineer, Hooli (2023-2025): delivered production features using Python, NLP, PyTorch
+- Lead ML Engineer, Wayne Tech (2020-2023): delivered production features using Python, PyTorch
+- Lead ML Engineer, Soylent (2018-2020): delivered production features using PyTorch, Python
+- Lead ML Engineer, Wayne Tech (2015-2018): delivered production features using PyTorch, Python
+- Lead ML Engineer, Cyberdyne (2014-2015): delivered production features using Python, PyTorch, NLP

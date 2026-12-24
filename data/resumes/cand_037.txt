@@ -1,0 +1,13 @@
+Name: Mohit Khan
+Title: Lead Java Developer
+Experience: 11 years
+Location: London
+Education: M.S. Data Science
+Skills: Spring Boot, SQL, AWS, Kubernetes, PostgreSQL
+Summary: Java Developer with 11 years of experience in Spring Boot, SQL, AWS.
+
+Work History:
+- Lead Java Developer, Globex (2024-2025): delivered production features using AWS, SQL
+- Lead Java Developer, Initech (2020-2024): delivered production features using Spring Boot, Kubernetes
+- Lead Java Developer, Acme (2017-2020): delivered production features using Spring Boot, AWS
+- Lead Java Developer, Umbrella (2014-2017): delivered production features using AWS, Kubernetes, Spring Boot

@@ -1,0 +1,11 @@
+Name: Nathan Garcia
+Title: Java Developer
+Experience: 3 years
+Location: Bengaluru
+Education: MCA
+Skills: Java, Spring Boot, AWS, Docker
+Summary: Java Developer with 3 years of experience in Java, Spring Boot, AWS.
+
+Work History:
+- Java Developer, Globex (2023-2025): delivered production features using AWS, Spring Boot, Java
+- Java Developer, Initech (2022-2023): delivered production features using Spring Boot, Docker

@@ -1,0 +1,12 @@
+Name: Harsh Garcia
+Title: Java Developer
+Experience: 4 years
+Location: Delhi
+Education: B.Tech Computer Science
+Skills: Java, Spring Boot, SQL, Docker, PostgreSQL
+Summary: Java Developer with 4 years of experience in Java, Spring Boot, SQL.
+
+Work History:
+- Java Developer, Vandelay (2024-2025): delivered production features using SQL, PostgreSQL
+- Java Developer, Soylent (2023-2024): delivered production features using SQL, Docker, Spring Boot
+- Java Developer, Stark Labs (2021-2023): delivered production features using Java, PostgreSQL, Spring Boot

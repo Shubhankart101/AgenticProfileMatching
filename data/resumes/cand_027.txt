@@ -1,0 +1,11 @@
+Name: Deepak Sharma
+Title: Full Stack Engineer
+Experience: 4 years
+Location: Remote
+Education: B.Tech Computer Science
+Skills: React, Node.js, JavaScript, SQL, GraphQL, Docker, MongoDB
+Summary: Full Stack Engineer with 4 years of experience in React, Node.js, JavaScript.
+
+Work History:
+- Full Stack Engineer, Hooli (2022-2025): delivered production features using Docker, SQL, JavaScript
+- Full Stack Engineer, Umbrella (2021-2022): delivered production features using React, Docker

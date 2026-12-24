@@ -1,0 +1,12 @@
+Name: Bhavna Smith
+Title: Senior Frontend Engineer
+Experience: 6 years
+Location: Bengaluru
+Education: B.Sc Information Technology
+Skills: React, TypeScript, JavaScript, HTML/CSS, GraphQL, Node.js, Redux
+Summary: Frontend Engineer with 6 years of experience in React, TypeScript, JavaScript.
+
+Work History:
+- Senior Frontend Engineer, Acme (2023-2025): delivered production features using Redux, TypeScript, GraphQL
+- Senior Frontend Engineer, Hooli (2020-2023): delivered production features using TypeScript, GraphQL
+- Senior Frontend Engineer, Initech (2019-2020): delivered production features using Node.js, React

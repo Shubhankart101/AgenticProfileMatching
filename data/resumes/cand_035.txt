@@ -1,0 +1,12 @@
+Name: Rajat Menon
+Title: Lead ML Engineer
+Experience: 11 years
+Location: Pune
+Education: M.S. Data Science
+Skills: Python, PyTorch, Machine Learning, Docker, AWS
+Summary: ML Engineer with 11 years of experience in Python, PyTorch, Machine Learning.
+
+Work History:
+- Lead ML Engineer, Umbrella (2021-2025): delivered production features using Machine Learning, PyTorch, AWS
+- Lead ML Engineer, Stark Labs (2017-2021): delivered production features using Docker, Python
+- Lead ML Engineer, Acme (2014-2017): delivered production features using Docker, PyTorch, AWS

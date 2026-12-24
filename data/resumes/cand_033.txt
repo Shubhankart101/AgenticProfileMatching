@@ -1,0 +1,11 @@
+Name: Gaurav Khan
+Title: Senior Full Stack Engineer
+Experience: 6 years
+Location: Pune
+Education: B.Sc Information Technology
+Skills: React, Node.js, SQL, GraphQL
+Summary: Full Stack Engineer with 6 years of experience in React, Node.js, SQL.
+
+Work History:
+- Senior Full Stack Engineer, Cyberdyne (2021-2025): delivered production features using React, GraphQL, Node.js
+- Senior Full Stack Engineer, Soylent (2019-2021): delivered production features using React, GraphQL, Node.js

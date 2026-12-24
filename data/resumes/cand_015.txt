@@ -1,0 +1,12 @@
+Name: Aditya Sharma
+Title: Senior Java Developer
+Experience: 5 years
+Location: London
+Education: B.Tech Computer Science
+Skills: Java, Spring Boot, SQL, Kubernetes, PostgreSQL, AWS
+Summary: Java Developer with 5 years of experience in Java, Spring Boot, SQL.
+
+Work History:
+- Senior Java Developer, Acme (2022-2025): delivered production features using PostgreSQL, SQL
+- Senior Java Developer, Cyberdyne (2021-2022): delivered production features using SQL, AWS, Kubernetes
+- Senior Java Developer, Acme (2020-2021): delivered production features using PostgreSQL, Spring Boot, SQL

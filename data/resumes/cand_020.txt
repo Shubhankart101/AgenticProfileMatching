@@ -1,0 +1,10 @@
+Name: Neha Bose
+Title: Frontend Engineer
+Experience: 3 years
+Location: Bengaluru
+Education: M.S. Data Science
+Skills: React, TypeScript, JavaScript, HTML/CSS, Docker, GraphQL
+Summary: Frontend Engineer with 3 years of experience in React, TypeScript, JavaScript.
+
+Work History:
+- Frontend Engineer, Wayne Tech (2022-2025): delivered production features using React, TypeScript, HTML/CSS

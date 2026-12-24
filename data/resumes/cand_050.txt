@@ -1,0 +1,13 @@
+Name: Mira Singh
+Title: Lead DevOps Engineer
+Experience: 11 years
+Location: Delhi
+Education: M.S. Data Science
+Skills: Kubernetes, CI/CD, Linux, Azure, AWS
+Summary: DevOps Engineer with 11 years of experience in Kubernetes, CI/CD, Linux.
+
+Work History:
+- Lead DevOps Engineer, Initech (2022-2025): delivered production features using Linux, Kubernetes, Azure
+- Lead DevOps Engineer, Vandelay (2020-2022): delivered production features using Kubernetes, Linux
+- Lead DevOps Engineer, Hooli (2016-2020): delivered production features using AWS, Azure, CI/CD
+- Lead DevOps Engineer, Globex (2014-2016): delivered production features using Linux, Azure

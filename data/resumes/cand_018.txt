@@ -1,0 +1,12 @@
+Name: Pooja Reddy
+Title: Java Developer
+Experience: 4 years
+Location: Berlin
+Education: M.Tech Computer Science
+Skills: Java, Spring Boot, PostgreSQL, Docker, Kubernetes
+Summary: Java Developer with 4 years of experience in Java, Spring Boot, PostgreSQL.
+
+Work History:
+- Java Developer, Initech (2023-2025): delivered production features using Docker, Kubernetes, Java
+- Java Developer, Initech (2022-2023): delivered production features using Docker, Spring Boot
+- Java Developer, Globex (2021-2022): delivered production features using Kubernetes, Spring Boot

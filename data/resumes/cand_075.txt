@@ -1,0 +1,12 @@
+Name: Isaac Brown
+Title: Lead Backend Engineer
+Experience: 9 years
+Location: Berlin
+Education: B.Sc Information Technology
+Skills: Python, SQL, PostgreSQL, Docker, Flask, FastAPI
+Summary: Backend Engineer with 9 years of experience in Python, SQL, PostgreSQL.
+
+Work History:
+- Lead Backend Engineer, Cyberdyne (2021-2025): delivered production features using Flask, PostgreSQL, FastAPI
+- Lead Backend Engineer, Soylent (2017-2021): delivered production features using SQL, PostgreSQL
+- Lead Backend Engineer, Umbrella (2016-2017): delivered production features using PostgreSQL, FastAPI

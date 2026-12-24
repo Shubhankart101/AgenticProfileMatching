@@ -1,0 +1,12 @@
+Name: Rhea Lee
+Title: Lead Frontend Engineer
+Experience: 11 years
+Location: Hyderabad
+Education: M.S. Data Science
+Skills: React, JavaScript, HTML/CSS, GraphQL, Docker, Node.js
+Summary: Frontend Engineer with 11 years of experience in React, JavaScript, HTML/CSS.
+
+Work History:
+- Lead Frontend Engineer, Initech (2021-2025): delivered production features using GraphQL, JavaScript
+- Lead Frontend Engineer, Vandelay (2017-2021): delivered production features using React, Docker, JavaScript
+- Lead Frontend Engineer, Hooli (2014-2017): delivered production features using React, JavaScript, Docker

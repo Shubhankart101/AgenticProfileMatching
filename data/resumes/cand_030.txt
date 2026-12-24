@@ -1,0 +1,14 @@
+Name: Divya Kapoor
+Title: Lead Java Developer
+Experience: 10 years
+Location: Delhi
+Education: M.S. Data Science
+Skills: Java, Spring Boot, SQL, Kubernetes, AWS
+Summary: Java Developer with 10 years of experience in Java, Spring Boot, SQL.
+
+Work History:
+- Lead Java Developer, Globex (2021-2025): delivered production features using AWS, Java, SQL
+- Lead Java Developer, Initech (2019-2021): delivered production features using SQL, Java
+- Lead Java Developer, Initech (2017-2019): delivered production features using AWS, Java
+- Lead Java Developer, Acme (2016-2017): delivered production features using Kubernetes, AWS, Spring Boot
+- Lead Java Developer, Umbrella (2015-2016): delivered production features using SQL, Kubernetes, Java

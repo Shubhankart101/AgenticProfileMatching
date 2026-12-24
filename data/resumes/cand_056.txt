@@ -1,0 +1,15 @@
+Name: Yuki Patel
+Title: Lead ML Engineer
+Experience: 11 years
+Location: Pune
+Education: M.S. Data Science
+Skills: Python, PyTorch, LangChain, Docker, NLP
+Summary: ML Engineer with 11 years of experience in Python, PyTorch, LangChain.
+
+Work History:
+- Lead ML Engineer, Cyberdyne (2023-2025): delivered production features using LangChain, Docker, Python
+- Lead ML Engineer, Stark Labs (2022-2023): delivered production features using NLP, Docker, LangChain
+- Lead ML Engineer, Acme (2020-2022): delivered production features using Docker, LangChain
+- Lead ML Engineer, Vandelay (2017-2020): delivered production features using PyTorch, NLP, Docker
+- Lead ML Engineer, Globex (2015-2017): delivered production features using PyTorch, NLP
+- Lead ML Engineer, Stark Labs (2014-2015): delivered production features using NLP, Python

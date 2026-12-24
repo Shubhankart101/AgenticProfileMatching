@@ -1,0 +1,12 @@
+Name: Kavya Verma
+Title: Lead Java Developer
+Experience: 9 years
+Location: Pune
+Education: M.Tech Computer Science
+Skills: Java, SQL, Kubernetes
+Summary: Java Developer with 9 years of experience in Java, SQL, Kubernetes.
+
+Work History:
+- Lead Java Developer, Cyberdyne (2021-2025): delivered production features using Kubernetes, SQL
+- Lead Java Developer, Soylent (2018-2021): delivered production features using Kubernetes, SQL
+- Lead Java Developer, Soylent (2016-2018): delivered production features using SQL, Kubernetes, Java

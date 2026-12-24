@@ -1,0 +1,12 @@
+Name: Siddharth Rao
+Title: Lead DevOps Engineer
+Experience: 9 years
+Location: Remote
+Education: B.Sc Information Technology
+Skills: Kubernetes, Python, Bicep, Azure
+Summary: DevOps Engineer with 9 years of experience in Kubernetes, Python, Bicep.
+
+Work History:
+- Lead DevOps Engineer, Hooli (2021-2025): delivered production features using Azure, Python
+- Lead DevOps Engineer, Hooli (2019-2021): delivered production features using Azure, Bicep, Kubernetes
+- Lead DevOps Engineer, Hooli (2016-2019): delivered production features using Bicep, Kubernetes

@@ -1,0 +1,13 @@
+Name: Jade Verma
+Title: Senior Data Scientist
+Experience: 6 years
+Location: London
+Education: MCA
+Skills: Python, Machine Learning, SQL, PyTorch
+Summary: Data Scientist with 6 years of experience in Python, Machine Learning, SQL.
+
+Work History:
+- Senior Data Scientist, Soylent (2024-2025): delivered production features using Python, PyTorch, Machine Learning
+- Senior Data Scientist, Globex (2021-2024): delivered production features using PyTorch, Python
+- Senior Data Scientist, Cyberdyne (2020-2021): delivered production features using Machine Learning, Python
+- Senior Data Scientist, Stark Labs (2019-2020): delivered production features using SQL, Machine Learning, Python

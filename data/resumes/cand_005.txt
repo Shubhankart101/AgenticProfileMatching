@@ -1,0 +1,13 @@
+Name: Rahul Joshi
+Title: Senior ML Engineer
+Experience: 7 years
+Location: Berlin
+Education: B.Tech Computer Science
+Skills: Python, Machine Learning, NLP, Azure
+Summary: ML Engineer with 7 years of experience in Python, Machine Learning, NLP.
+
+Work History:
+- Senior ML Engineer, Wayne Tech (2024-2025): delivered production features using Machine Learning, NLP
+- Senior ML Engineer, Soylent (2023-2024): delivered production features using Azure, NLP, Machine Learning
+- Senior ML Engineer, Soylent (2020-2023): delivered production features using Python, NLP
+- Senior ML Engineer, Initech (2018-2020): delivered production features using Python, Machine Learning, NLP

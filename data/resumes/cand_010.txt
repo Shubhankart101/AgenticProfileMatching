@@ -1,0 +1,13 @@
+Name: Diya Kumar
+Title: Senior Java Developer
+Experience: 7 years
+Location: Hyderabad
+Education: M.Tech Computer Science
+Skills: Spring Boot, SQL, Kubernetes, Docker
+Summary: Java Developer with 7 years of experience in Spring Boot, SQL, Kubernetes.
+
+Work History:
+- Senior Java Developer, Hooli (2022-2025): delivered production features using Docker, Spring Boot, Kubernetes
+- Senior Java Developer, Stark Labs (2020-2022): delivered production features using Spring Boot, Kubernetes
+- Senior Java Developer, Soylent (2019-2020): delivered production features using Docker, Kubernetes
+- Senior Java Developer, Globex (2018-2019): delivered production features using Spring Boot, Docker

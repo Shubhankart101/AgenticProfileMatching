@@ -1,0 +1,10 @@
+Name: Felix Kapoor
+Title: Backend Engineer
+Experience: 4 years
+Location: Berlin
+Education: M.S. Data Science
+Skills: SQL, PostgreSQL, Flask, Docker, AWS
+Summary: Backend Engineer with 4 years of experience in SQL, PostgreSQL, Flask.
+
+Work History:
+- Backend Engineer, Soylent (2021-2025): delivered production features using PostgreSQL, SQL

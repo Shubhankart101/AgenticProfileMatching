@@ -1,0 +1,12 @@
+Name: Akash Mehta
+Title: Senior Frontend Engineer
+Experience: 5 years
+Location: Delhi
+Education: MCA
+Skills: React, TypeScript, JavaScript, HTML/CSS, Docker, Node.js, GraphQL
+Summary: Frontend Engineer with 5 years of experience in React, TypeScript, JavaScript.
+
+Work History:
+- Senior Frontend Engineer, Cyberdyne (2024-2025): delivered production features using HTML/CSS, React
+- Senior Frontend Engineer, Vandelay (2021-2024): delivered production features using Node.js, React
+- Senior Frontend Engineer, Acme (2020-2021): delivered production features using React, TypeScript, GraphQL

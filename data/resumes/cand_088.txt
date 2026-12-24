@@ -1,0 +1,11 @@
+Name: Ivy Bose
+Title: DevOps Engineer
+Experience: 4 years
+Location: Mumbai
+Education: MCA
+Skills: Docker, Kubernetes, CI/CD, Linux, AWS
+Summary: DevOps Engineer with 4 years of experience in Docker, Kubernetes, CI/CD.
+
+Work History:
+- DevOps Engineer, Acme (2023-2025): delivered production features using Kubernetes, CI/CD, AWS
+- DevOps Engineer, Umbrella (2021-2023): delivered production features using Docker, Linux

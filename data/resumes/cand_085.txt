@@ -1,0 +1,15 @@
+Name: Leo Rao
+Title: Lead DevOps Engineer
+Experience: 12 years
+Location: Mumbai
+Education: MCA
+Skills: Docker, Kubernetes, CI/CD, Linux, AWS, Azure
+Summary: DevOps Engineer with 12 years of experience in Docker, Kubernetes, CI/CD.
+
+Work History:
+- Lead DevOps Engineer, Cyberdyne (2023-2025): delivered production features using Docker, Linux
+- Lead DevOps Engineer, Globex (2022-2023): delivered production features using Kubernetes, Docker
+- Lead DevOps Engineer, Acme (2021-2022): delivered production features using AWS, Docker, Kubernetes
+- Lead DevOps Engineer, Acme (2017-2021): delivered production features using Kubernetes, AWS, Azure
+- Lead DevOps Engineer, Cyberdyne (2015-2017): delivered production features using Kubernetes, AWS, CI/CD
+- Lead DevOps Engineer, Soylent (2013-2015): delivered production features using CI/CD, Kubernetes

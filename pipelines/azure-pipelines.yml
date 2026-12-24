@@ -1,0 +1,81 @@
+trigger:
+  branches:
+    include: [main]
+
+pool:
+  vmImage: ubuntu-latest
+
+parameters:
+  - name: environment
+    type: string
+    default: dev
+    values: [dev, prod]
+  - name: serviceConnection
+    type: string
+    default: sc-profilematch   # Azure DevOps service connection (workload identity federation)
+  - name: stateResourceGroup
+    type: string
+    default: rg-tfstate
+  - name: stateStorageAccount
+    type: string
+    default: stprofilematchtfstate   # replace with your state storage account
+
+stages:
+  - stage: ci
+    jobs:
+      - job: test
+        steps:
+          - template: templates/python-ci.yml
+          - task: TerraformInstaller@1
+            inputs:
+              terraformVersion: 1.9.8
+          - script: |
+              terraform fmt -check -recursive
+              terraform init -backend=false
+              terraform validate
+            workingDirectory: infra
+            displayName: Validate Terraform
+
+  - stage: infra
+    dependsOn: ci
+    jobs:
+      - deployment: bootstrap
+        environment: ${{ parameters.environment }}
+        strategy:
+          runOnce:
+            deploy:
+              steps:
+                - checkout: self
+                - template: templates/deploy-infra.yml
+                  parameters:
+                    serviceConnection: ${{ parameters.serviceConnection }}
+                    environment: ${{ parameters.environment }}
+                    stateResourceGroup: ${{ parameters.stateResourceGroup }}
+                    stateStorageAccount: ${{ parameters.stateStorageAccount }}
+                    outputPrefix: boot
+
+  - stage: release
+    dependsOn: infra
+    variables:
+      registryName: $[ stageDependencies.infra.bootstrap.outputs['bootstrap.bootDeploy.bootRegistryName'] ]
+    jobs:
+      - deployment: app
+        environment: ${{ parameters.environment }}
+        strategy:
+          runOnce:
+            deploy:
+              steps:
+                - checkout: self
+                - template: templates/build-image.yml
+                  parameters:
+                    serviceConnection: ${{ parameters.serviceConnection }}
+                    registryName: $(registryName)
+                - template: templates/deploy-infra.yml
+                  parameters:
+                    serviceConnection: ${{ parameters.serviceConnection }}
+                    environment: ${{ parameters.environment }}
+                    stateResourceGroup: ${{ parameters.stateResourceGroup }}
+                    stateStorageAccount: ${{ parameters.stateStorageAccount }}
+                    containerImage: $(build.imageRef)
+                    containerPort: '8000'
+                    outputPrefix: rel

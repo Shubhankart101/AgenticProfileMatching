@@ -1,0 +1,13 @@
+Name: Owen Gupta
+Title: Lead Data Scientist
+Experience: 9 years
+Location: Mumbai
+Education: B.Sc Information Technology
+Skills: Python, Data Analysis, SQL
+Summary: Data Scientist with 9 years of experience in Python, Data Analysis, SQL.
+
+Work History:
+- Lead Data Scientist, Acme (2021-2025): delivered production features using Python, Data Analysis
+- Lead Data Scientist, Soylent (2020-2021): delivered production features using Data Analysis, SQL, Python
+- Lead Data Scientist, Hooli (2019-2020): delivered production features using Data Analysis, Python
+- Lead Data Scientist, Acme (2016-2019): delivered production features using Data Analysis, Python, SQL

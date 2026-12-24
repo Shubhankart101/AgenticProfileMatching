@@ -1,0 +1,14 @@
+Name: Caleb Doe
+Title: Lead Backend Engineer
+Experience: 12 years
+Location: London
+Education: M.Tech Computer Science
+Skills: Python, SQL, PostgreSQL, AWS, FastAPI, Flask
+Summary: Backend Engineer with 12 years of experience in Python, SQL, PostgreSQL.
+
+Work History:
+- Lead Backend Engineer, Hooli (2022-2025): delivered production features using AWS, FastAPI
+- Lead Backend Engineer, Vandelay (2019-2022): delivered production features using Flask, FastAPI, PostgreSQL
+- Lead Backend Engineer, Cyberdyne (2018-2019): delivered production features using PostgreSQL, Python, AWS
+- Lead Backend Engineer, Hooli (2015-2018): delivered production features using FastAPI, AWS
+- Lead Backend Engineer, Initech (2013-2015): delivered production features using FastAPI, AWS

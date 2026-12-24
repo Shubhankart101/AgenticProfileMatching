@@ -1,0 +1,12 @@
+Name: Amelia Lee
+Title: Lead Full Stack Engineer
+Experience: 10 years
+Location: Delhi
+Education: MCA
+Skills: React, Node.js, JavaScript, MongoDB
+Summary: Full Stack Engineer with 10 years of experience in React, Node.js, JavaScript.
+
+Work History:
+- Lead Full Stack Engineer, Acme (2022-2025): delivered production features using React, MongoDB
+- Lead Full Stack Engineer, Acme (2019-2022): delivered production features using MongoDB, JavaScript
+- Lead Full Stack Engineer, Wayne Tech (2015-2019): delivered production features using JavaScript, Node.js, React

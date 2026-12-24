@@ -1,0 +1,10 @@
+Name: Ruby Iyer
+Title: Junior Full Stack Engineer
+Experience: 1 years
+Location: London
+Education: M.Tech Computer Science
+Skills: React, Node.js, JavaScript, SQL, AWS, GraphQL, TypeScript
+Summary: Full Stack Engineer with 1 years of experience in React, Node.js, JavaScript.
+
+Work History:
+- Junior Full Stack Engineer, Wayne Tech (2024-2025): delivered production features using TypeScript, AWS, JavaScript

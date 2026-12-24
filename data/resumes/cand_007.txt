@@ -1,0 +1,10 @@
+Name: Vikram Reddy
+Title: ML Engineer
+Experience: 2 years
+Location: Mumbai
+Education: B.Sc Information Technology
+Skills: Python, PyTorch, Machine Learning, LangChain, Azure, Kubernetes
+Summary: ML Engineer with 2 years of experience in Python, PyTorch, Machine Learning.
+
+Work History:
+- ML Engineer, Umbrella (2023-2025): delivered production features using Azure, Kubernetes, LangChain

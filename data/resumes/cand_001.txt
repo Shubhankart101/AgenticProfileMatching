@@ -1,0 +1,11 @@
+Name: John Smith
+Title: Frontend Engineer
+Experience: 3 years
+Location: Bengaluru
+Education: B.Tech Computer Science
+Skills: React, TypeScript, JavaScript, HTML/CSS
+Summary: Frontend Engineer with 3 years of experience in React, TypeScript, JavaScript.
+
+Work History:
+- Frontend Engineer, Umbrella (2024-2025): delivered production features using JavaScript, React
+- Frontend Engineer, Wayne Tech (2022-2024): delivered production features using React, JavaScript

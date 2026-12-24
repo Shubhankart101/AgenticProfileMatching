@@ -1,0 +1,11 @@
+Name: Simran Garcia
+Title: Java Developer
+Experience: 3 years
+Location: Remote
+Education: M.S. Data Science
+Skills: Java, Spring Boot, Docker, AWS, PostgreSQL
+Summary: Java Developer with 3 years of experience in Java, Spring Boot, Docker.
+
+Work History:
+- Java Developer, Acme (2023-2025): delivered production features using Docker, AWS, Spring Boot
+- Java Developer, Vandelay (2022-2023): delivered production features using PostgreSQL, Spring Boot, Java

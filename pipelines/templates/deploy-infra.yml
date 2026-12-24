@@ -1,0 +1,51 @@
+parameters:
+  - name: serviceConnection
+    type: string
+  - name: environment
+    type: string
+  - name: stateResourceGroup
+    type: string
+  - name: stateStorageAccount
+    type: string
+  - name: stateContainer
+    type: string
+    default: tfstate
+  - name: containerImage
+    type: string
+    default: mcr.microsoft.com/k8se/quickstart:latest
+  - name: containerPort
+    type: string
+    default: '80'
+  - name: outputPrefix
+    type: string
+    default: infra
+
+steps:
+  - task: TerraformInstaller@1
+    inputs:
+      terraformVersion: 1.9.8
+  - task: AzureCLI@2
+    displayName: Terraform apply (${{ parameters.environment }})
+    name: ${{ parameters.outputPrefix }}Deploy
+    inputs:
+      azureSubscription: ${{ parameters.serviceConnection }}
+      scriptType: bash
+      scriptLocation: inlineScript
+      addSpnToEnvironment: true
+      workingDirectory: infra
+      inlineScript: |
+        export ARM_USE_OIDC=true ARM_CLIENT_ID=$servicePrincipalId ARM_TENANT_ID=$tenantId
+        export ARM_OIDC_AZURE_SERVICE_CONNECTION_ID=$AZURESUBSCRIPTION_SERVICE_CONNECTION_ID
+        export ARM_SUBSCRIPTION_ID=$(az account show --query id -o tsv)
+        export TF_VAR_subscription_id=$ARM_SUBSCRIPTION_ID
+        export TF_VAR_container_image='${{ parameters.containerImage }}'
+        export TF_VAR_container_port='${{ parameters.containerPort }}'
+        terraform init -input=false \
+          -backend-config="resource_group_name=${{ parameters.stateResourceGroup }}" \
+          -backend-config="storage_account_name=${{ parameters.stateStorageAccount }}" \
+          -backend-config="container_name=${{ parameters.stateContainer }}" \
+          -backend-config="key=profilematch-${{ parameters.environment }}.tfstate" \
+          -backend-config="use_azuread_auth=true"
+        terraform apply -input=false -auto-approve -var-file=environments/${{ parameters.environment }}.tfvars
+        echo "##vso[task.setvariable variable=${{ parameters.outputPrefix }}RegistryName;isOutput=true]$(terraform output -raw registry_name)"
+        echo "##vso[task.setvariable variable=${{ parameters.outputPrefix }}AppUrl;isOutput=true]$(terraform output -raw app_url)"

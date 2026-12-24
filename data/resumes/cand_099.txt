@@ -1,0 +1,13 @@
+Name: Naveen Rao
+Title: Lead Java Developer
+Experience: 11 years
+Location: Bengaluru
+Education: B.Sc Information Technology
+Skills: Java, Spring Boot, SQL, AWS
+Summary: Java Developer with 11 years of experience in Java, Spring Boot, SQL.
+
+Work History:
+- Lead Java Developer, Initech (2024-2025): delivered production features using AWS, Java, SQL
+- Lead Java Developer, Soylent (2021-2024): delivered production features using SQL, Spring Boot, Java
+- Lead Java Developer, Vandelay (2017-2021): delivered production features using AWS, Java, Spring Boot
+- Lead Java Developer, Globex (2014-2017): delivered production features using SQL, Java

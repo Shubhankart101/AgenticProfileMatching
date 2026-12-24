@@ -1,0 +1,16 @@
+Name: Ravi Menon
+Title: Lead Backend Engineer
+Experience: 12 years
+Location: Pune
+Education: B.Tech Computer Science
+Skills: Python, SQL, PostgreSQL, Java, Kubernetes, Django
+Summary: Backend Engineer with 12 years of experience in Python, SQL, PostgreSQL.
+
+Work History:
+- Lead Backend Engineer, Acme (2024-2025): delivered production features using Java, Django, Kubernetes
+- Lead Backend Engineer, Wayne Tech (2023-2024): delivered production features using Python, Java
+- Lead Backend Engineer, Umbrella (2020-2023): delivered production features using Kubernetes, Python
+- Lead Backend Engineer, Hooli (2018-2020): delivered production features using PostgreSQL, Python, Kubernetes
+- Lead Backend Engineer, Umbrella (2017-2018): delivered production features using PostgreSQL, Python
+- Lead Backend Engineer, Cyberdyne (2015-2017): delivered production features using Python, PostgreSQL, SQL
+- Lead Backend Engineer, Wayne Tech (2013-2015): delivered production features using Django, Kubernetes, PostgreSQL

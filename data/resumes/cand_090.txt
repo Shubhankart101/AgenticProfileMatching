@@ -1,0 +1,10 @@
+Name: Iris Reddy
+Title: DevOps Engineer
+Experience: 3 years
+Location: Berlin
+Education: M.S. Data Science
+Skills: Docker, Kubernetes, CI/CD, Linux, AWS, Python
+Summary: DevOps Engineer with 3 years of experience in Docker, Kubernetes, CI/CD.
+
+Work History:
+- DevOps Engineer, Umbrella (2022-2025): delivered production features using Linux, AWS

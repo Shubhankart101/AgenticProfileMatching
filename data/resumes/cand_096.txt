@@ -1,0 +1,14 @@
+Name: Tara Bose
+Title: Lead Frontend Engineer
+Experience: 10 years
+Location: Delhi
+Education: B.Tech Computer Science
+Skills: React, TypeScript, JavaScript, HTML/CSS, Redux, Node.js
+Summary: Frontend Engineer with 10 years of experience in React, TypeScript, JavaScript.
+
+Work History:
+- Lead Frontend Engineer, Initech (2023-2025): delivered production features using Node.js, HTML/CSS
+- Lead Frontend Engineer, Initech (2021-2023): delivered production features using JavaScript, Node.js, HTML/CSS
+- Lead Frontend Engineer, Wayne Tech (2020-2021): delivered production features using HTML/CSS, JavaScript
+- Lead Frontend Engineer, Umbrella (2017-2020): delivered production features using React, JavaScript, Redux
+- Lead Frontend Engineer, Initech (2015-2017): delivered production features using HTML/CSS, React

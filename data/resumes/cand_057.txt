@@ -1,0 +1,10 @@
+Name: Liam Mehta
+Title: Backend Engineer
+Experience: 3 years
+Location: Berlin
+Education: M.S. Data Science
+Skills: Python, SQL, PostgreSQL, Kubernetes
+Summary: Backend Engineer with 3 years of experience in Python, SQL, PostgreSQL.
+
+Work History:
+- Backend Engineer, Umbrella (2022-2025): delivered production features using Kubernetes, SQL

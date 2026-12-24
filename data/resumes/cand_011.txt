@@ -1,0 +1,13 @@
+Name: Karan Mehta
+Title: Lead Frontend Engineer
+Experience: 10 years
+Location: Remote
+Education: B.Sc Information Technology
+Skills: React, TypeScript, JavaScript, HTML/CSS, Node.js, GraphQL, Redux
+Summary: Frontend Engineer with 10 years of experience in React, TypeScript, JavaScript.
+
+Work History:
+- Lead Frontend Engineer, Initech (2022-2025): delivered production features using JavaScript, HTML/CSS
+- Lead Frontend Engineer, Vandelay (2019-2022): delivered production features using JavaScript, React, GraphQL
+- Lead Frontend Engineer, Soylent (2018-2019): delivered production features using Node.js, TypeScript
+- Lead Frontend Engineer, Umbrella (2015-2018): delivered production features using JavaScript, React

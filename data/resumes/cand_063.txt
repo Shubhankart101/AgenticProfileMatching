@@ -1,0 +1,11 @@
+Name: Mason Gupta
+Title: Senior ML Engineer
+Experience: 5 years
+Location: Hyderabad
+Education: MCA
+Skills: Python, PyTorch, Machine Learning, Kubernetes, AWS
+Summary: ML Engineer with 5 years of experience in Python, PyTorch, Machine Learning.
+
+Work History:
+- Senior ML Engineer, Vandelay (2021-2025): delivered production features using Kubernetes, Machine Learning
+- Senior ML Engineer, Acme (2020-2021): delivered production features using AWS, Kubernetes, PyTorch

@@ -1,0 +1,10 @@
+Name: Adam Verma
+Title: Full Stack Engineer
+Experience: 2 years
+Location: Delhi
+Education: M.S. Data Science
+Skills: React, Node.js, SQL, TypeScript
+Summary: Full Stack Engineer with 2 years of experience in React, Node.js, SQL.
+
+Work History:
+- Full Stack Engineer, Stark Labs (2023-2025): delivered production features using Node.js, TypeScript, SQL

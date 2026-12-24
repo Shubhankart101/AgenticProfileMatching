@@ -1,0 +1,14 @@
+Name: Swati Rao
+Title: Lead DevOps Engineer
+Experience: 8 years
+Location: Delhi
+Education: B.Sc Information Technology
+Skills: Docker, CI/CD, Linux, Azure
+Summary: DevOps Engineer with 8 years of experience in Docker, CI/CD, Linux.
+
+Work History:
+- Lead DevOps Engineer, Vandelay (2024-2025): delivered production features using Docker, Azure, Linux
+- Lead DevOps Engineer, Hooli (2023-2024): delivered production features using Azure, Linux
+- Lead DevOps Engineer, Vandelay (2020-2023): delivered production features using Azure, CI/CD, Docker
+- Lead DevOps Engineer, Globex (2018-2020): delivered production features using CI/CD, Linux, Docker
+- Lead DevOps Engineer, Acme (2017-2018): delivered production features using Linux, Azure, CI/CD

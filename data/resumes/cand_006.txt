@@ -1,0 +1,11 @@
+Name: Sneha Wilson
+Title: Senior DevOps Engineer
+Experience: 5 years
+Location: Mumbai
+Education: B.Tech Computer Science
+Skills: Kubernetes, CI/CD, Linux, Azure, AWS, Terraform
+Summary: DevOps Engineer with 5 years of experience in Kubernetes, CI/CD, Linux.
+
+Work History:
+- Senior DevOps Engineer, Acme (2022-2025): delivered production features using AWS, Terraform
+- Senior DevOps Engineer, Hooli (2020-2022): delivered production features using Kubernetes, Terraform, Linux

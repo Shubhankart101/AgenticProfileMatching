@@ -1,0 +1,13 @@
+Name: Leila Iyer
+Title: Senior Frontend Engineer
+Experience: 7 years
+Location: Hyderabad
+Education: M.Tech Computer Science
+Skills: React, TypeScript, JavaScript, HTML/CSS, Node.js, Redux, GraphQL
+Summary: Frontend Engineer with 7 years of experience in React, TypeScript, JavaScript.
+
+Work History:
+- Senior Frontend Engineer, Wayne Tech (2024-2025): delivered production features using HTML/CSS, Node.js
+- Senior Frontend Engineer, Umbrella (2023-2024): delivered production features using GraphQL, JavaScript, Redux
+- Senior Frontend Engineer, Globex (2020-2023): delivered production features using React, Node.js
+- Senior Frontend Engineer, Umbrella (2018-2020): delivered production features using JavaScript, Redux, TypeScript

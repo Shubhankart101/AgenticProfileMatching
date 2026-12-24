@@ -1,0 +1,12 @@
+Name: Kunal Iyer
+Title: Senior DevOps Engineer
+Experience: 7 years
+Location: Delhi
+Education: M.Tech Computer Science
+Skills: Docker, Kubernetes, CI/CD, Terraform, AWS
+Summary: DevOps Engineer with 7 years of experience in Docker, Kubernetes, CI/CD.
+
+Work History:
+- Senior DevOps Engineer, Hooli (2021-2025): delivered production features using AWS, CI/CD, Terraform
+- Senior DevOps Engineer, Acme (2020-2021): delivered production features using CI/CD, Docker, AWS
+- Senior DevOps Engineer, Umbrella (2018-2020): delivered production features using Kubernetes, CI/CD, Docker

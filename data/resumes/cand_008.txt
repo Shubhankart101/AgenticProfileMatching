@@ -1,0 +1,15 @@
+Name: Ananya Mehta
+Title: Lead DevOps Engineer
+Experience: 11 years
+Location: Bengaluru
+Education: MCA
+Skills: Docker, CI/CD, Linux, Azure
+Summary: DevOps Engineer with 11 years of experience in Docker, CI/CD, Linux.
+
+Work History:
+- Lead DevOps Engineer, Globex (2024-2025): delivered production features using CI/CD, Docker
+- Lead DevOps Engineer, Stark Labs (2023-2024): delivered production features using Docker, Azure
+- Lead DevOps Engineer, Vandelay (2022-2023): delivered production features using Linux, Azure
+- Lead DevOps Engineer, Vandelay (2020-2022): delivered production features using Azure, Docker
+- Lead DevOps Engineer, Wayne Tech (2016-2020): delivered production features using Docker, Azure
+- Lead DevOps Engineer, Globex (2014-2016): delivered production features using Azure, CI/CD, Docker

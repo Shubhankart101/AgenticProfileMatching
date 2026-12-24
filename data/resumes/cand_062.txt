@@ -1,0 +1,15 @@
+Name: Sophia Garcia
+Title: Lead Data Scientist
+Experience: 12 years
+Location: London
+Education: M.S. Data Science
+Skills: Python, Machine Learning, Data Analysis, SQL, PyTorch, TensorFlow
+Summary: Data Scientist with 12 years of experience in Python, Machine Learning, Data Analysis.
+
+Work History:
+- Lead Data Scientist, Stark Labs (2023-2025): delivered production features using Machine Learning, Python
+- Lead Data Scientist, Acme (2020-2023): delivered production features using PyTorch, SQL, Data Analysis
+- Lead Data Scientist, Hooli (2018-2020): delivered production features using Data Analysis, Python, TensorFlow
+- Lead Data Scientist, Wayne Tech (2017-2018): delivered production features using SQL, TensorFlow, PyTorch
+- Lead Data Scientist, Stark Labs (2014-2017): delivered production features using SQL, TensorFlow
+- Lead Data Scientist, Globex (2013-2014): delivered production features using TensorFlow, SQL

@@ -1,0 +1,14 @@
+Name: Anjali Wilson
+Title: Lead ML Engineer
+Experience: 12 years
+Location: Delhi
+Education: MCA
+Skills: Python, PyTorch, Machine Learning, AWS, Azure, Docker
+Summary: ML Engineer with 12 years of experience in Python, PyTorch, Machine Learning.
+
+Work History:
+- Lead ML Engineer, Stark Labs (2024-2025): delivered production features using Machine Learning, PyTorch
+- Lead ML Engineer, Hooli (2022-2024): delivered production features using Python, Azure, PyTorch
+- Lead ML Engineer, Initech (2021-2022): delivered production features using Azure, Machine Learning
+- Lead ML Engineer, Hooli (2017-2021): delivered production features using Python, Azure
+- Lead ML Engineer, Acme (2013-2017): delivered production features using AWS, Machine Learning, PyTorch

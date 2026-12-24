@@ -1,0 +1,14 @@
+Name: Lily Chopra
+Title: Lead Backend Engineer
+Experience: 12 years
+Location: London
+Education: MCA
+Skills: Flask
+Summary: Backend Engineer with 12 years of experience in Flask.
+
+Work History:
+- Lead Backend Engineer, Vandelay (2024-2025): delivered production features using Flask
+- Lead Backend Engineer, Hooli (2020-2024): delivered production features using Flask
+- Lead Backend Engineer, Initech (2018-2020): delivered production features using Flask
+- Lead Backend Engineer, Acme (2014-2018): delivered production features using Flask
+- Lead Backend Engineer, Initech (2013-2014): delivered production features using Flask

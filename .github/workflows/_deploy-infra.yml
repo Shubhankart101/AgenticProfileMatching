@@ -1,0 +1,83 @@
+name: _deploy-infra
+on:
+  workflow_call:
+    inputs:
+      environment:
+        type: string
+        required: true
+      container-image:
+        type: string
+        default: mcr.microsoft.com/k8se/quickstart:latest
+      container-port:
+        type: string
+        default: '80'
+      plan-only:
+        type: boolean
+        default: false
+    outputs:
+      registry-name:
+        value: ${{ jobs.deploy.outputs.registry-name }}
+      registry-login-server:
+        value: ${{ jobs.deploy.outputs.registry-login-server }}
+      resource-group:
+        value: ${{ jobs.deploy.outputs.resource-group }}
+      app-name:
+        value: ${{ jobs.deploy.outputs.app-name }}
+      app-url:
+        value: ${{ jobs.deploy.outputs.app-url }}
+
+permissions:
+  id-token: write
+  contents: read
+
+jobs:
+  deploy:
+    runs-on: ubuntu-latest
+    environment: ${{ inputs.environment }}
+    concurrency: terraform-${{ inputs.environment }}
+    outputs:
+      registry-name: ${{ steps.out.outputs.registry-name }}
+      registry-login-server: ${{ steps.out.outputs.registry-login-server }}
+      resource-group: ${{ steps.out.outputs.resource-group }}
+      app-name: ${{ steps.out.outputs.app-name }}
+      app-url: ${{ steps.out.outputs.app-url }}
+    env:
+      ARM_USE_OIDC: 'true'
+      ARM_CLIENT_ID: ${{ secrets.AZURE_CLIENT_ID }}
+      ARM_TENANT_ID: ${{ secrets.AZURE_TENANT_ID }}
+      ARM_SUBSCRIPTION_ID: ${{ secrets.AZURE_SUBSCRIPTION_ID }}
+      TF_VAR_subscription_id: ${{ secrets.AZURE_SUBSCRIPTION_ID }}
+      TF_VAR_container_image: ${{ inputs.container-image }}
+      TF_VAR_container_port: ${{ inputs.container-port }}
+      TF_IN_AUTOMATION: 'true'
+    defaults:
+      run:
+        working-directory: infra
+    steps:
+      - uses: actions/checkout@v4
+      - uses: hashicorp/setup-terraform@v3
+        with:
+          terraform_version: 1.9.8
+          terraform_wrapper: false
+      - name: Init (remote state)
+        run: |
+          terraform init \
+            -backend-config="resource_group_name=${{ secrets.TF_STATE_RESOURCE_GROUP }}" \
+            -backend-config="storage_account_name=${{ secrets.TF_STATE_STORAGE_ACCOUNT }}" \
+            -backend-config="container_name=${{ secrets.TF_STATE_CONTAINER || 'tfstate' }}" \
+            -backend-config="key=profilematch-${{ inputs.environment }}.tfstate" \
+            -backend-config="use_oidc=true"
+      - name: Plan
+        run: terraform plan -input=false -var-file=environments/${{ inputs.environment }}.tfvars -out=tfplan
+      - name: Apply
+        if: ${{ !inputs.plan-only }}
+        run: terraform apply -input=false -auto-approve tfplan
+      - name: Publish outputs
+        id: out
+        if: ${{ !inputs.plan-only }}
+        run: |
+          echo "registry-name=$(terraform output -raw registry_name)" >> "$GITHUB_OUTPUT"
+          echo "registry-login-server=$(terraform output -raw registry_login_server)" >> "$GITHUB_OUTPUT"
+          echo "resource-group=$(terraform output -raw resource_group_name)" >> "$GITHUB_OUTPUT"
+          echo "app-name=$(terraform output -raw container_app_name)" >> "$GITHUB_OUTPUT"
+          echo "app-url=$(terraform output -raw app_url)" >> "$GITHUB_OUTPUT"

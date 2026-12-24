@@ -1,0 +1,10 @@
+Name: Amit Mehta
+Title: Junior Data Scientist
+Experience: 1 years
+Location: Remote
+Education: MCA
+Skills: Machine Learning, Data Analysis, TensorFlow, SQL
+Summary: Data Scientist with 1 years of experience in Machine Learning, Data Analysis, TensorFlow.
+
+Work History:
+- Junior Data Scientist, Wayne Tech (2024-2025): delivered production features using SQL, Data Analysis, Machine Learning

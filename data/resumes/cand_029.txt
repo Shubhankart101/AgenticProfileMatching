@@ -1,0 +1,10 @@
+Name: Suresh Patel
+Title: Java Developer
+Experience: 2 years
+Location: London
+Education: M.S. Data Science
+Skills: Java, Spring Boot, SQL, Docker
+Summary: Java Developer with 2 years of experience in Java, Spring Boot, SQL.
+
+Work History:
+- Java Developer, Soylent (2023-2025): delivered production features using Java, Docker, SQL

@@ -1,0 +1,19 @@
+parameters:
+  - name: pythonVersion
+    type: string
+    default: '3.12'
+
+steps:
+  - task: UsePythonVersion@0
+    inputs:
+      versionSpec: ${{ parameters.pythonVersion }}
+  - script: pip install -r requirements.txt -r requirements-dev.txt
+    displayName: Install dependencies
+  - script: ruff check .
+    displayName: Lint
+  - script: pytest -q --junitxml=test-results.xml
+    displayName: Test
+  - task: PublishTestResults@2
+    condition: always()
+    inputs:
+      testResultsFiles: test-results.xml

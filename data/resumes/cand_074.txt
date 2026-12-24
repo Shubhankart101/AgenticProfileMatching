@@ -1,0 +1,10 @@
+Name: Grace Garcia
+Title: Junior Backend Engineer
+Experience: 1 years
+Location: Berlin
+Education: B.Tech Computer Science
+Skills: Python, SQL, PostgreSQL, Flask, Docker
+Summary: Backend Engineer with 1 years of experience in Python, SQL, PostgreSQL.
+
+Work History:
+- Junior Backend Engineer, Cyberdyne (2024-2025): delivered production features using SQL, Flask, PostgreSQL

@@ -1,0 +1,14 @@
+Name: Chloe Chopra
+Title: Lead Full Stack Engineer
+Experience: 9 years
+Location: Berlin
+Education: B.Tech Computer Science
+Skills: Node.js, JavaScript, SQL, GraphQL, AWS, MongoDB
+Summary: Full Stack Engineer with 9 years of experience in Node.js, JavaScript, SQL.
+
+Work History:
+- Lead Full Stack Engineer, Hooli (2022-2025): delivered production features using SQL, Node.js
+- Lead Full Stack Engineer, Umbrella (2021-2022): delivered production features using GraphQL, SQL, MongoDB
+- Lead Full Stack Engineer, Globex (2019-2021): delivered production features using AWS, SQL, JavaScript
+- Lead Full Stack Engineer, Umbrella (2017-2019): delivered production features using Node.js, AWS
+- Lead Full Stack Engineer, Stark Labs (2016-2017): delivered production features using Node.js, GraphQL

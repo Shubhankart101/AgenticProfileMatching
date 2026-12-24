@@ -1,0 +1,13 @@
+Name: Jane Doe
+Title: Senior Frontend Engineer
+Experience: 5 years
+Location: London
+Education: B.Tech Computer Science
+Skills: React, Redux, TypeScript, Node.js, GraphQL
+Summary: Frontend Engineer with 5 years of experience in React, Redux, TypeScript.
+
+Work History:
+- Senior Frontend Engineer, Soylent (2024-2025): delivered production features using Redux, React
+- Senior Frontend Engineer, Hooli (2022-2024): delivered production features using Redux, Node.js, TypeScript
+- Senior Frontend Engineer, Hooli (2021-2022): delivered production features using Node.js, TypeScript
+- Senior Frontend Engineer, Globex (2020-2021): delivered production features using TypeScript, React

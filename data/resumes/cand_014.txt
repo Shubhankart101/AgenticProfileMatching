@@ -1,0 +1,12 @@
+Name: Isha Gupta
+Title: Senior DevOps Engineer
+Experience: 6 years
+Location: Remote
+Education: B.Sc Information Technology
+Skills: Docker, Kubernetes, CI/CD, Linux, Azure
+Summary: DevOps Engineer with 6 years of experience in Docker, Kubernetes, CI/CD.
+
+Work History:
+- Senior DevOps Engineer, Vandelay (2023-2025): delivered production features using Linux, Docker
+- Senior DevOps Engineer, Hooli (2021-2023): delivered production features using Linux, CI/CD
+- Senior DevOps Engineer, Wayne Tech (2019-2021): delivered production features using Docker, Kubernetes

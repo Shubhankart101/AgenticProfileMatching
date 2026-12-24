@@ -1,0 +1,10 @@
+Name: Chen Nair
+Title: Backend Engineer
+Experience: 3 years
+Location: Pune
+Education: MCA
+Skills: Python, SQL, PostgreSQL, Java
+Summary: Backend Engineer with 3 years of experience in Python, SQL, PostgreSQL.
+
+Work History:
+- Backend Engineer, Stark Labs (2022-2025): delivered production features using Java, PostgreSQL, SQL

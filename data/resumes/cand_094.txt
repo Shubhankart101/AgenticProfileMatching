@@ -1,0 +1,13 @@
+Name: Anika Verma
+Title: Senior DevOps Engineer
+Experience: 6 years
+Location: London
+Education: B.Sc Information Technology
+Skills: Docker, Kubernetes, CI/CD, Linux, Python, Bicep, AWS
+Summary: DevOps Engineer with 6 years of experience in Docker, Kubernetes, CI/CD.
+
+Work History:
+- Senior DevOps Engineer, Umbrella (2024-2025): delivered production features using AWS, Linux, Bicep
+- Senior DevOps Engineer, Wayne Tech (2021-2024): delivered production features using Linux, Kubernetes, Python
+- Senior DevOps Engineer, Globex (2020-2021): delivered production features using AWS, Kubernetes, Docker
+- Senior DevOps Engineer, Initech (2019-2020): delivered production features using Linux, Bicep

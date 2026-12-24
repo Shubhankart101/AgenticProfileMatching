@@ -1,0 +1,10 @@
+Name: Sana Kapoor
+Title: Backend Engineer
+Experience: 2 years
+Location: Hyderabad
+Education: M.S. Data Science
+Skills: Python, SQL, PostgreSQL, Flask, Docker, AWS
+Summary: Backend Engineer with 2 years of experience in Python, SQL, PostgreSQL.
+
+Work History:
+- Backend Engineer, Globex (2023-2025): delivered production features using Docker, AWS, Flask

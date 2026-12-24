@@ -1,0 +1,11 @@
+Name: Arjun Wilson
+Title: Full Stack Engineer
+Experience: 2 years
+Location: Berlin
+Education: MCA
+Skills: React, Node.js, JavaScript, SQL, AWS, MongoDB
+Summary: Full Stack Engineer with 2 years of experience in React, Node.js, JavaScript.
+
+Work History:
+- Full Stack Engineer, Soylent (2024-2025): delivered production features using AWS, React, MongoDB
+- Full Stack Engineer, Wayne Tech (2023-2024): delivered production features using Node.js, MongoDB

@@ -1,0 +1,10 @@
+Name: Harper Reddy
+Title: Data Scientist
+Experience: 2 years
+Location: Remote
+Education: M.Tech Computer Science
+Skills: Python, Machine Learning, Data Analysis, SQL, NLP
+Summary: Data Scientist with 2 years of experience in Python, Machine Learning, Data Analysis.
+
+Work History:
+- Data Scientist, Cyberdyne (2023-2025): delivered production features using Machine Learning, Data Analysis

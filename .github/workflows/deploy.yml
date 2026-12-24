@@ -1,0 +1,60 @@
+name: deploy
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+    inputs:
+      environment:
+        description: Target environment
+        type: choice
+        options: [dev, prod]
+        default: dev
+
+permissions:
+  id-token: write
+  contents: read
+
+jobs:
+  ci:
+    uses: ./.github/workflows/_ci-python.yml
+
+  validate:
+    uses: ./.github/workflows/_terraform-validate.yml
+
+  # Stage 1: create registry/identity/environment (placeholder image) so an image can be pushed.
+  infra:
+    needs: [ci, validate]
+    uses: ./.github/workflows/_deploy-infra.yml
+    with:
+      environment: ${{ inputs.environment || 'dev' }}
+    secrets: inherit
+
+  image:
+    needs: infra
+    uses: ./.github/workflows/_build-image.yml
+    with:
+      environment: ${{ inputs.environment || 'dev' }}
+      registry-name: ${{ needs.infra.outputs.registry-name }}
+    secrets: inherit
+
+  # Stage 2: same template again, now pointing the container app at the new image.
+  release:
+    needs: image
+    uses: ./.github/workflows/_deploy-infra.yml
+    with:
+      environment: ${{ inputs.environment || 'dev' }}
+      container-image: ${{ needs.image.outputs.image }}
+      container-port: '8000'
+    secrets: inherit
+
+  smoke-test:
+    needs: release
+    runs-on: ubuntu-latest
+    steps:
+      - name: Wait for /healthz
+        run: |
+          for i in $(seq 1 20); do
+            curl -fsS "${{ needs.release.outputs.app-url }}/healthz" && exit 0
+            sleep 15
+          done
+          exit 1

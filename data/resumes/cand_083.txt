@@ -1,0 +1,13 @@
+Name: Hugo Chopra
+Title: Lead Frontend Engineer
+Experience: 9 years
+Location: London
+Education: MCA
+Skills: React, TypeScript, JavaScript, HTML/CSS, Redux, Node.js, GraphQL
+Summary: Frontend Engineer with 9 years of experience in React, TypeScript, JavaScript.
+
+Work History:
+- Lead Frontend Engineer, Acme (2022-2025): delivered production features using HTML/CSS, JavaScript
+- Lead Frontend Engineer, Stark Labs (2020-2022): delivered production features using React, HTML/CSS
+- Lead Frontend Engineer, Acme (2019-2020): delivered production features using React, HTML/CSS
+- Lead Frontend Engineer, Stark Labs (2016-2019): delivered production features using TypeScript, GraphQL, HTML/CSS

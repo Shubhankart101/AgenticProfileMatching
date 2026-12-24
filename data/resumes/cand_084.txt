@@ -1,0 +1,10 @@
+Name: Alice Mehta
+Title: Data Scientist
+Experience: 2 years
+Location: Bengaluru
+Education: B.Sc Information Technology
+Skills: Python, Machine Learning, Data Analysis, NLP, PyTorch, SQL
+Summary: Data Scientist with 2 years of experience in Python, Machine Learning, Data Analysis.
+
+Work History:
+- Data Scientist, Acme (2023-2025): delivered production features using SQL, Machine Learning

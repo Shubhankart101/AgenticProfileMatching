@@ -1,0 +1,10 @@
+Name: Sanjay Das
+Title: Frontend Engineer
+Experience: 2 years
+Location: Hyderabad
+Education: B.Sc Information Technology
+Skills: React, TypeScript, JavaScript, HTML/CSS, Redux
+Summary: Frontend Engineer with 2 years of experience in React, TypeScript, JavaScript.
+
+Work History:
+- Frontend Engineer, Acme (2023-2025): delivered production features using HTML/CSS, Redux, React

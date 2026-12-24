@@ -1,0 +1,12 @@
+Name: Lucas Das
+Title: Lead Frontend Engineer
+Experience: 9 years
+Location: Remote
+Education: M.Tech Computer Science
+Skills: React, TypeScript, JavaScript, HTML/CSS, Redux, Node.js
+Summary: Frontend Engineer with 9 years of experience in React, TypeScript, JavaScript.
+
+Work History:
+- Lead Frontend Engineer, Globex (2021-2025): delivered production features using JavaScript, React, Node.js
+- Lead Frontend Engineer, Cyberdyne (2018-2021): delivered production features using Node.js, React
+- Lead Frontend Engineer, Soylent (2016-2018): delivered production features using React, JavaScript

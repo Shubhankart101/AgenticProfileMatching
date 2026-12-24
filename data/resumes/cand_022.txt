@@ -1,0 +1,12 @@
+Name: Riya Wilson
+Title: Lead Backend Engineer
+Experience: 8 years
+Location: London
+Education: B.Sc Information Technology
+Skills: PostgreSQL, AWS, Java
+Summary: Backend Engineer with 8 years of experience in PostgreSQL, AWS, Java.
+
+Work History:
+- Lead Backend Engineer, Initech (2024-2025): delivered production features using Java, AWS
+- Lead Backend Engineer, Wayne Tech (2020-2024): delivered production features using PostgreSQL, AWS
+- Lead Backend Engineer, Stark Labs (2017-2020): delivered production features using AWS, Java

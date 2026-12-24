@@ -1,0 +1,10 @@
+Name: Hiro Verma
+Title: DevOps Engineer
+Experience: 3 years
+Location: Hyderabad
+Education: B.Sc Information Technology
+Skills: Docker, Kubernetes, Linux, AWS, Azure, Python
+Summary: DevOps Engineer with 3 years of experience in Docker, Kubernetes, Linux.
+
+Work History:
+- DevOps Engineer, Stark Labs (2022-2025): delivered production features using AWS, Linux, Docker

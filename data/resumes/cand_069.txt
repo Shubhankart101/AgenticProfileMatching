@@ -1,0 +1,10 @@
+Name: Jacob Sharma
+Title: Junior DevOps Engineer
+Experience: 1 years
+Location: Hyderabad
+Education: B.Sc Information Technology
+Skills: Docker, Kubernetes, CI/CD, Linux, Azure
+Summary: DevOps Engineer with 1 years of experience in Docker, Kubernetes, CI/CD.
+
+Work History:
+- Junior DevOps Engineer, Soylent (2024-2025): delivered production features using Linux, Kubernetes, Azure

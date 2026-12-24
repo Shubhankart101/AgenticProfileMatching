@@ -1,0 +1,11 @@
+name: ci
+on:
+  pull_request:
+  push:
+    branches-ignore: [main]
+
+jobs:
+  python:
+    uses: ./.github/workflows/_ci-python.yml
+  terraform:
+    uses: ./.github/workflows/_terraform-validate.yml

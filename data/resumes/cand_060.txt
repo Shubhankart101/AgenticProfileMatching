@@ -1,0 +1,11 @@
+Name: Olivia Patel
+Title: Frontend Engineer
+Experience: 4 years
+Location: Hyderabad
+Education: M.S. Data Science
+Skills: React, TypeScript, JavaScript, HTML/CSS, Redux, Node.js
+Summary: Frontend Engineer with 4 years of experience in React, TypeScript, JavaScript.
+
+Work History:
+- Frontend Engineer, Acme (2023-2025): delivered production features using JavaScript, HTML/CSS
+- Frontend Engineer, Initech (2021-2023): delivered production features using Redux, HTML/CSS

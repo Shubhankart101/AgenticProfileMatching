@@ -1,0 +1,13 @@
+Name: Tarun Reddy
+Title: Senior ML Engineer
+Experience: 6 years
+Location: Hyderabad
+Education: B.Sc Information Technology
+Skills: Python, PyTorch, Machine Learning, AWS, NLP
+Summary: ML Engineer with 6 years of experience in Python, PyTorch, Machine Learning.
+
+Work History:
+- Senior ML Engineer, Cyberdyne (2024-2025): delivered production features using AWS, Machine Learning, NLP
+- Senior ML Engineer, Acme (2023-2024): delivered production features using NLP, PyTorch, Machine Learning
+- Senior ML Engineer, Wayne Tech (2020-2023): delivered production features using Python, NLP, PyTorch
+- Senior ML Engineer, Globex (2019-2020): delivered production features using AWS, NLP

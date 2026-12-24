@@ -1,0 +1,12 @@
+Name: Tanya Brown
+Title: Senior Full Stack Engineer
+Experience: 6 years
+Location: London
+Education: B.Sc Information Technology
+Skills: React, Node.js, JavaScript, SQL, Docker
+Summary: Full Stack Engineer with 6 years of experience in React, Node.js, JavaScript.
+
+Work History:
+- Senior Full Stack Engineer, Wayne Tech (2024-2025): delivered production features using JavaScript, SQL
+- Senior Full Stack Engineer, Globex (2022-2024): delivered production features using Docker, Node.js
+- Senior Full Stack Engineer, Stark Labs (2019-2022): delivered production features using Docker, React

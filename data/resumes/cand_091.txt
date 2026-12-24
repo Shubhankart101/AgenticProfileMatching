@@ -1,0 +1,12 @@
+Name: Theo Lee
+Title: Senior DevOps Engineer
+Experience: 6 years
+Location: Bengaluru
+Education: M.Tech Computer Science
+Skills: Docker, Kubernetes, Linux, Bicep, AWS
+Summary: DevOps Engineer with 6 years of experience in Docker, Kubernetes, Linux.
+
+Work History:
+- Senior DevOps Engineer, Initech (2022-2025): delivered production features using Kubernetes, Bicep
+- Senior DevOps Engineer, Acme (2021-2022): delivered production features using Docker, AWS
+- Senior DevOps Engineer, Initech (2019-2021): delivered production features using Kubernetes, Docker

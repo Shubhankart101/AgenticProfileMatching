@@ -1,0 +1,11 @@
+Name: Shreya Kumar
+Title: Senior Full Stack Engineer
+Experience: 5 years
+Location: Berlin
+Education: B.Tech Computer Science
+Skills: React, JavaScript, SQL, GraphQL
+Summary: Full Stack Engineer with 5 years of experience in React, JavaScript, SQL.
+
+Work History:
+- Senior Full Stack Engineer, Wayne Tech (2023-2025): delivered production features using JavaScript, SQL
+- Senior Full Stack Engineer, Vandelay (2020-2023): delivered production features using GraphQL, SQL

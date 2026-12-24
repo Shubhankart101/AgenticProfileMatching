@@ -1,0 +1,13 @@
+Name: Manish Sharma
+Title: Lead ML Engineer
+Experience: 11 years
+Location: Pune
+Education: MCA
+Skills: Python, PyTorch, Machine Learning, Kubernetes
+Summary: ML Engineer with 11 years of experience in Python, PyTorch, Machine Learning.
+
+Work History:
+- Lead ML Engineer, Soylent (2022-2025): delivered production features using PyTorch, Kubernetes, Python
+- Lead ML Engineer, Stark Labs (2019-2022): delivered production features using Kubernetes, PyTorch, Machine Learning
+- Lead ML Engineer, Umbrella (2017-2019): delivered production features using Machine Learning, PyTorch
+- Lead ML Engineer, Stark Labs (2014-2017): delivered production features using Machine Learning, Python, PyTorch

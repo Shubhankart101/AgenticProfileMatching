@@ -1,0 +1,11 @@
+Name: Oscar Iyer
+Title: Data Scientist
+Experience: 3 years
+Location: Remote
+Education: B.Tech Computer Science
+Skills: Python, Machine Learning, Data Analysis, TensorFlow, SQL
+Summary: Data Scientist with 3 years of experience in Python, Machine Learning, Data Analysis.
+
+Work History:
+- Data Scientist, Umbrella (2024-2025): delivered production features using TensorFlow, Machine Learning, SQL
+- Data Scientist, Vandelay (2022-2024): delivered production features using Data Analysis, Python

@@ -1,0 +1,13 @@
+Name: Noah Doe
+Title: Lead Data Scientist
+Experience: 9 years
+Location: Mumbai
+Education: B.Sc Information Technology
+Skills: Python, Machine Learning, Data Analysis, PyTorch
+Summary: Data Scientist with 9 years of experience in Python, Machine Learning, Data Analysis.
+
+Work History:
+- Lead Data Scientist, Initech (2022-2025): delivered production features using Data Analysis, Python
+- Lead Data Scientist, Vandelay (2021-2022): delivered production features using PyTorch, Data Analysis, Python
+- Lead Data Scientist, Hooli (2017-2021): delivered production features using Python, PyTorch
+- Lead Data Scientist, Hooli (2016-2017): delivered production features using PyTorch, Python

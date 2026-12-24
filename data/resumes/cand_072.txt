@@ -1,0 +1,11 @@
+Name: Ella Bose
+Title: Full Stack Engineer
+Experience: 2 years
+Location: Bengaluru
+Education: B.Tech Computer Science
+Skills: React, Node.js, JavaScript, SQL, GraphQL, TypeScript, AWS
+Summary: Full Stack Engineer with 2 years of experience in React, Node.js, JavaScript.
+
+Work History:
+- Full Stack Engineer, Stark Labs (2024-2025): delivered production features using JavaScript, AWS, GraphQL
+- Full Stack Engineer, Wayne Tech (2023-2024): delivered production features using GraphQL, AWS

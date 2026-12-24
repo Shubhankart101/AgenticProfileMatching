@@ -1,0 +1,14 @@
+Name: Emma Iyer
+Title: Lead Java Developer
+Experience: 12 years
+Location: Bengaluru
+Education: MCA
+Skills: Java, Spring Boot, SQL, Docker, AWS
+Summary: Java Developer with 12 years of experience in Java, Spring Boot, SQL.
+
+Work History:
+- Lead Java Developer, Soylent (2021-2025): delivered production features using SQL, Docker, AWS
+- Lead Java Developer, Hooli (2017-2021): delivered production features using Spring Boot, AWS
+- Lead Java Developer, Soylent (2016-2017): delivered production features using SQL, Java, AWS
+- Lead Java Developer, Vandelay (2015-2016): delivered production features using Java, Spring Boot, Docker
+- Lead Java Developer, Stark Labs (2013-2015): delivered production features using Java, Spring Boot, Docker

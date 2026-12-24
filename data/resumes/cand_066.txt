@@ -1,0 +1,11 @@
+Name: Mia Bose
+Title: Senior ML Engineer
+Experience: 5 years
+Location: Remote
+Education: MCA
+Skills: Machine Learning, Azure, LangChain, Docker
+Summary: ML Engineer with 5 years of experience in Machine Learning, Azure, LangChain.
+
+Work History:
+- Senior ML Engineer, Umbrella (2023-2025): delivered production features using Azure, Machine Learning
+- Senior ML Engineer, Cyberdyne (2020-2023): delivered production features using LangChain, Docker

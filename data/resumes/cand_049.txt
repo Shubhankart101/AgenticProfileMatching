@@ -1,0 +1,11 @@
+Name: Dev Nair
+Title: ML Engineer
+Experience: 4 years
+Location: London
+Education: B.Tech Computer Science
+Skills: Python, PyTorch, AWS, Azure, NLP
+Summary: ML Engineer with 4 years of experience in Python, PyTorch, AWS.
+
+Work History:
+- ML Engineer, Hooli (2022-2025): delivered production features using PyTorch, AWS
+- ML Engineer, Cyberdyne (2021-2022): delivered production features using Python, PyTorch, NLP

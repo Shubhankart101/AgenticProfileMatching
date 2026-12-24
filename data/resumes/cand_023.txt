@@ -1,0 +1,11 @@
+Name: Varun Joshi
+Title: Full Stack Engineer
+Experience: 2 years
+Location: Mumbai
+Education: MCA
+Skills: React, Node.js, JavaScript, TypeScript
+Summary: Full Stack Engineer with 2 years of experience in React, Node.js, JavaScript.
+
+Work History:
+- Full Stack Engineer, Acme (2024-2025): delivered production features using Node.js, React
+- Full Stack Engineer, Globex (2023-2024): delivered production features using Node.js, TypeScript

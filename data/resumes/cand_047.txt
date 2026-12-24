@@ -1,0 +1,12 @@
+Name: Ishaan Wilson
+Title: Java Developer
+Experience: 4 years
+Location: Bengaluru
+Education: M.S. Data Science
+Skills: Java, SQL, AWS, Docker
+Summary: Java Developer with 4 years of experience in Java, SQL, AWS.
+
+Work History:
+- Java Developer, Stark Labs (2024-2025): delivered production features using Docker, SQL, AWS
+- Java Developer, Globex (2022-2024): delivered production features using Java, Docker, AWS
+- Java Developer, Soylent (2021-2022): delivered production features using AWS, Java

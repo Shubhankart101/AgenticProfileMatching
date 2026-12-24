@@ -1,0 +1,10 @@
+Name: Nora Brown
+Title: Full Stack Engineer
+Experience: 2 years
+Location: Mumbai
+Education: M.S. Data Science
+Skills: Node.js, JavaScript, GraphQL
+Summary: Full Stack Engineer with 2 years of experience in Node.js, JavaScript, GraphQL.
+
+Work History:
+- Full Stack Engineer, Globex (2023-2025): delivered production features using JavaScript, GraphQL

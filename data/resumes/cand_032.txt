@@ -1,0 +1,13 @@
+Name: Nisha Sharma
+Title: Lead Backend Engineer
+Experience: 11 years
+Location: Berlin
+Education: B.Tech Computer Science
+Skills: Python, SQL, Java, Flask, AWS
+Summary: Backend Engineer with 11 years of experience in Python, SQL, Java.
+
+Work History:
+- Lead Backend Engineer, Hooli (2024-2025): delivered production features using Flask, AWS
+- Lead Backend Engineer, Stark Labs (2022-2024): delivered production features using Flask, Python, SQL
+- Lead Backend Engineer, Stark Labs (2018-2022): delivered production features using Java, Python, Flask
+- Lead Backend Engineer, Acme (2014-2018): delivered production features using Java, Flask, AWS

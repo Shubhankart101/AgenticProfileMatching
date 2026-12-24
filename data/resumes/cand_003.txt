@@ -1,0 +1,12 @@
+Name: Aarav Das
+Title: Senior Java Developer
+Experience: 6 years
+Location: Remote
+Education: M.Tech Computer Science
+Skills: Java, Spring Boot, SQL, PostgreSQL, Docker, AWS
+Summary: Java Developer with 6 years of experience in Java, Spring Boot, SQL.
+
+Work History:
+- Senior Java Developer, Acme (2022-2025): delivered production features using Docker, Spring Boot, Java
+- Senior Java Developer, Wayne Tech (2020-2022): delivered production features using Java, Spring Boot, AWS
+- Senior Java Developer, Stark Labs (2019-2020): delivered production features using AWS, SQL, Spring Boot

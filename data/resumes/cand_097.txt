@@ -1,0 +1,12 @@
+Name: Vivek Mehta
+Title: Lead Full Stack Engineer
+Experience: 10 years
+Location: Mumbai
+Education: M.S. Data Science
+Skills: React, JavaScript, SQL, GraphQL, MongoDB, AWS
+Summary: Full Stack Engineer with 10 years of experience in React, JavaScript, SQL.
+
+Work History:
+- Lead Full Stack Engineer, Initech (2022-2025): delivered production features using GraphQL, SQL
+- Lead Full Stack Engineer, Stark Labs (2018-2022): delivered production features using SQL, GraphQL, JavaScript
+- Lead Full Stack Engineer, Cyberdyne (2015-2018): delivered production features using GraphQL, SQL, React

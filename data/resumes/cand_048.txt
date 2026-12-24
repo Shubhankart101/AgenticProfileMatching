@@ -1,0 +1,11 @@
+Name: Zoya Bose
+Title: Senior ML Engineer
+Experience: 6 years
+Location: Remote
+Education: B.Tech Computer Science
+Skills: Python, PyTorch, Azure, NLP
+Summary: ML Engineer with 6 years of experience in Python, PyTorch, Azure.
+
+Work History:
+- Senior ML Engineer, Initech (2022-2025): delivered production features using Azure, Python, NLP
+- Senior ML Engineer, Soylent (2019-2022): delivered production features using Python, PyTorch

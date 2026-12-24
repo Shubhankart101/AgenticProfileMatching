@@ -1,0 +1,11 @@
+Name: Max Reddy
+Title: Senior ML Engineer
+Experience: 6 years
+Location: Bengaluru
+Education: M.S. Data Science
+Skills: Python, PyTorch, Machine Learning, Docker, Azure
+Summary: ML Engineer with 6 years of experience in Python, PyTorch, Machine Learning.
+
+Work History:
+- Senior ML Engineer, Vandelay (2022-2025): delivered production features using Docker, Python, Machine Learning
+- Senior ML Engineer, Wayne Tech (2019-2022): delivered production features using Machine Learning, Azure

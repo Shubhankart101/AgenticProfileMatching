@@ -1,0 +1,12 @@
+Name: Nikhil Joshi
+Title: Senior DevOps Engineer
+Experience: 7 years
+Location: Mumbai
+Education: B.Sc Information Technology
+Skills: Docker, CI/CD, Linux, Terraform, Azure, AWS
+Summary: DevOps Engineer with 7 years of experience in Docker, CI/CD, Linux.
+
+Work History:
+- Senior DevOps Engineer, Vandelay (2023-2025): delivered production features using Azure, AWS, Linux
+- Senior DevOps Engineer, Initech (2019-2023): delivered production features using AWS, CI/CD, Terraform
+- Senior DevOps Engineer, Globex (2018-2019): delivered production features using Azure, AWS, Linux

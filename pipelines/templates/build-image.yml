@@ -1,0 +1,22 @@
+parameters:
+  - name: serviceConnection
+    type: string
+  - name: registryName
+    type: string
+  - name: imageName
+    type: string
+    default: profile-matching
+
+steps:
+  - task: AzureCLI@2
+    displayName: Build and push image with ACR Tasks
+    name: build
+    inputs:
+      azureSubscription: ${{ parameters.serviceConnection }}
+      scriptType: bash
+      scriptLocation: inlineScript
+      inlineScript: |
+        tag=$(echo "$(Build.SourceVersion)" | cut -c1-8)
+        server=$(az acr show --name ${{ parameters.registryName }} --query loginServer -o tsv)
+        az acr build --registry ${{ parameters.registryName }} --image ${{ parameters.imageName }}:$tag .
+        echo "##vso[task.setvariable variable=imageRef;isOutput=true]$server/${{ parameters.imageName }}:$tag"

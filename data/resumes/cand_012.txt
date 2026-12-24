@@ -1,0 +1,15 @@
+Name: Meera Gupta
+Title: Lead Data Scientist
+Experience: 9 years
+Location: Bengaluru
+Education: B.Sc Information Technology
+Skills: Python, Machine Learning, PyTorch, NLP, TensorFlow
+Summary: Data Scientist with 9 years of experience in Python, Machine Learning, PyTorch.
+
+Work History:
+- Lead Data Scientist, Globex (2024-2025): delivered production features using PyTorch, Python
+- Lead Data Scientist, Stark Labs (2022-2024): delivered production features using PyTorch, Machine Learning, TensorFlow
+- Lead Data Scientist, Acme (2020-2022): delivered production features using TensorFlow, NLP, Machine Learning
+- Lead Data Scientist, Stark Labs (2019-2020): delivered production features using PyTorch, Python, NLP
+- Lead Data Scientist, Wayne Tech (2017-2019): delivered production features using Machine Learning, NLP, PyTorch
+- Lead Data Scientist, Soylent (2016-2017): delivered production features using Python, Machine Learning
