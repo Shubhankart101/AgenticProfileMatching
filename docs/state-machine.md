@@ -1,29 +1,51 @@
 # State machine
 
-Generated from the compiled graph by `python scripts/export_diagram.py` (source: [diagrams/state_machine.mmd](diagrams/state_machine.mmd)). Dotted edges are conditional.
+Source: [diagrams/state_machine.mmd](diagrams/state_machine.mmd) (hand-curated); rendered image: [diagrams/state_machine.png](diagrams/state_machine.png). `python scripts/export_diagram.py` writes the raw graph from the compiled LangGraph to `diagrams/state_machine.generated.mmd` so the two can be compared. Dotted edges are the shortcuts that skip the search pipeline.
 
 ```mermaid
-graph TD;
-	__start__([__start__]):::first
-	parse_jd(parse_jd)
-	extract_requirements(extract_requirements)
-	search_resumes(search_resumes)
-	rank_candidates(rank_candidates)
-	generate_report(generate_report)
-	human_feedback(human_feedback)
-	__end__([__end__]):::last
-	__start__ --> parse_jd;
-	parse_jd -.->|search / refine| extract_requirements;
-	parse_jd -.->|compare / explain / interview / detail / finalize / help| human_feedback;
-	extract_requirements -.->|requirements found| search_resumes;
-	extract_requirements -.->|nothing understood: clarify| human_feedback;
-	search_resumes --> rank_candidates;
-	rank_candidates --> generate_report;
-	generate_report --> human_feedback;
-	human_feedback --> __end__;
-	classDef first fill-opacity:0
-	classDef last fill:#bfb6fc
+flowchart LR
+    START(("START<br/>user message")):::term
+
+    subgraph TURN["One conversation turn - LangGraph run, state restored per thread_id (MemorySaver)"]
+        direction LR
+        PJ["<b>parse_jd</b><br/>classify intent<br/><i>search, refine, compare, explain,<br/>interview, detail, finalize, help</i>"]:::router
+        ER["<b>extract_requirements</b><br/>parse JD or apply refinement<br/><i>must-have, nice-to-have, min years</i>"]:::prep
+
+        subgraph ROUNDS["Multi-round screening"]
+            direction TB
+            SR["<b>search_resumes</b><br/><b>Round 1</b>: screen all 100 resumes<br/>skills + experience + RAG similarity<br/>keep top 10"]:::round
+            RC["<b>rank_candidates</b><br/><b>Round 2</b>: deep analysis of the 10<br/><b>Round 3</b>: HIRE / NO-HIRE / borderline"]:::round
+            SR --> RC
+        end
+
+        GR["<b>generate_report</b><br/>match table, strengths and gaps,<br/>ranking-change explanation"]:::report
+        HF["<b>human_feedback</b><br/>compose reply from stored state<br/><i>compare, why-ranked, interview Qs,<br/>report, final recommendation, help</i>"]:::feedback
+    end
+
+    END(("END<br/>reply sent")):::term
+
+    START --> PJ
+    PJ -- "search / refine" --> ER
+    PJ -. "follow-up questions<br/>(skip the search)" .-> HF
+    ER -- "requirements found" --> SR
+    ER -. "nothing understood<br/>(clarify)" .-> HF
+    RC --> GR --> HF
+    HF --> END
+    END ~~~ NOTE["Next user message re-enters at START<br/>with state restored from the checkpoint"]:::note
+
+    classDef note fill:#ffffff,stroke:#d9d9d9,color:#595959,stroke-dasharray: 3 3
+
+    classDef term fill:#262626,stroke:#262626,color:#ffffff
+    classDef router fill:#e6f4ff,stroke:#1677ff,color:#003a8c
+    classDef prep fill:#e6fffb,stroke:#13c2c2,color:#00474f
+    classDef round fill:#f6ffed,stroke:#52c41a,color:#135200
+    classDef report fill:#f9f0ff,stroke:#722ed1,color:#391085
+    classDef feedback fill:#fff0f6,stroke:#eb2f96,color:#780650
+    style TURN fill:#fafafa,stroke:#bfbfbf,stroke-dasharray: 5 5
+    style ROUNDS fill:#fcfff7,stroke:#95de64
 ```
+
+Colour key: blue = intent routing, teal = requirement parsing, green = the three screening rounds, purple = report, pink = reply composition.
 
 ## Node reference
 
