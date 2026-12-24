@@ -1,47 +1,55 @@
 ---
 config:
+  theme: base
+  fontFamily: Arial, Helvetica, sans-serif
+  themeVariables:
+    fontSize: 24px
+    lineColor: "#333333"
   flowchart:
     curve: basis
-    nodeSpacing: 50
-    rankSpacing: 70
+    nodeSpacing: 90
+    rankSpacing: 90
+    padding: 30
+    wrappingWidth: 700
 ---
-flowchart LR
-    START(("START<br/>user message")):::term
+flowchart TB
+    START(["<b>START</b><br/>user message"]):::term
 
-    subgraph TURN["One conversation turn - LangGraph run, state restored per thread_id (MemorySaver)"]
-        direction LR
-        PJ["<b>parse_jd</b><br/>classify intent<br/><i>search, refine, compare, explain,<br/>interview, detail, finalize, help</i>"]:::router
-        ER["<b>extract_requirements</b><br/>parse JD or apply refinement<br/><i>must-have, nice-to-have, min years</i>"]:::prep
+    PJ["<b>1. parse_jd</b><br/>Classify the intent<br/><i>search · refine · compare · explain<br/>interview · detail · finalize · help</i>"]:::router
 
-        subgraph ROUNDS["Multi-round screening"]
-            direction TB
-            SR["<b>search_resumes</b><br/><b>Round 1</b>: screen all 100 resumes<br/>skills + experience + RAG similarity<br/>keep top 10"]:::round
-            RC["<b>rank_candidates</b><br/><b>Round 2</b>: deep analysis of the 10<br/><b>Round 3</b>: HIRE / NO-HIRE / borderline"]:::round
-            SR --> RC
-        end
+    ER["<b>2. extract_requirements</b><br/>Parse the JD or apply a refinement<br/><i>must-have · nice-to-have · minimum years</i>"]:::prep
 
-        GR["<b>generate_report</b><br/>match table, strengths and gaps,<br/>ranking-change explanation"]:::report
-        HF["<b>human_feedback</b><br/>compose reply from stored state<br/><i>compare, why-ranked, interview Qs,<br/>report, final recommendation, help</i>"]:::feedback
+    subgraph ROUNDS["MULTI-ROUND SCREENING"]
+        direction TB
+        SR["<b>3. search_resumes - ROUND 1</b><br/>Screen all 100 resumes<br/>skills + experience + RAG similarity<br/>keep the top 10"]:::round
+        RC["<b>4. rank_candidates - ROUNDS 2 + 3</b><br/>Round 2: deep analysis of the 10<br/>Round 3: HIRE / NO-HIRE / borderline"]:::round
+        SR --> RC
     end
 
-    END(("END<br/>reply sent")):::term
+    GR["<b>5. generate_report</b><br/>Match table · strengths and gaps<br/>ranking-change explanation"]:::report
+
+    HF["<b>6. human_feedback</b><br/>Compose the reply from stored state<br/><i>comparison · why-ranked · interview questions<br/>candidate report · final recommendation · help</i>"]:::feedback
+
+    END(["<b>END</b><br/>reply sent to user"]):::term
+
+    NOTE["Next user message re-enters at START<br/>state restored by MemorySaver (thread_id)"]:::note
 
     START --> PJ
-    PJ -- "search / refine" --> ER
-    PJ -. "follow-up questions<br/>(skip the search)" .-> HF
-    ER -- "requirements found" --> SR
-    ER -. "nothing understood<br/>(clarify)" .-> HF
-    RC --> GR --> HF
-    HF --> END
-    END ~~~ NOTE["Next user message re-enters at START<br/>with state restored from the checkpoint"]:::note
+    PJ == "search / refine" ==> ER
+    ER == "requirements found" ==> SR
+    RC ==> GR
+    GR ==> HF
+    HF ==> END
+    END -.-> NOTE
 
-    classDef note fill:#ffffff,stroke:#d9d9d9,color:#595959,stroke-dasharray: 3 3
+    PJ -. "follow-up question" .-> HF
+    ER -. "nothing understood (clarify)" .-> HF
 
-    classDef term fill:#262626,stroke:#262626,color:#ffffff
-    classDef router fill:#e6f4ff,stroke:#1677ff,color:#003a8c
-    classDef prep fill:#e6fffb,stroke:#13c2c2,color:#00474f
-    classDef round fill:#f6ffed,stroke:#52c41a,color:#135200
-    classDef report fill:#f9f0ff,stroke:#722ed1,color:#391085
-    classDef feedback fill:#fff0f6,stroke:#eb2f96,color:#780650
-    style TURN fill:#fafafa,stroke:#bfbfbf,stroke-dasharray: 5 5
-    style ROUNDS fill:#fcfff7,stroke:#95de64
+    classDef term fill:#1f1f1f,stroke:#000000,stroke-width:3px,color:#ffffff
+    classDef router fill:#d6e9ff,stroke:#1677ff,stroke-width:3px,color:#002a6e
+    classDef prep fill:#cffaf5,stroke:#13a8a8,stroke-width:3px,color:#00383d
+    classDef round fill:#d9f7be,stroke:#389e0d,stroke-width:3px,color:#0b3d00
+    classDef report fill:#efdbff,stroke:#722ed1,stroke-width:3px,color:#22075e
+    classDef feedback fill:#ffd6e7,stroke:#eb2f96,stroke-width:3px,color:#610b3a
+    classDef note fill:#fffbe6,stroke:#d4b106,stroke-width:2px,stroke-dasharray: 6 4,color:#614700
+    style ROUNDS fill:#f6ffed,stroke:#52c41a,stroke-width:3px,stroke-dasharray: 8 6,color:#135200
