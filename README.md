@@ -8,7 +8,9 @@ The agent is fully deterministic (keyword/skill extraction + a dependency-free T
 
 ```powershell
 pip install -r requirements.txt -r requirements-dev.txt
-python demo.py              # health check + scripted demo: 6 conversation flows with the reasoning trace
+python demo.py              # health check + scripted demo: 11 conversation flows with the reasoning trace
+python demo.py --flow 9     # run a single flow (1-11)
+python demo.py --no-trace   # hide the reasoning trace
 python demo.py --check-only # just the application health check (8 checks incl. a live HTTP server; exit code 1 on failure)
 python chat_cli.py --trace  # interactive chat
 python -m pytest -q         # conversation-flow + API tests
@@ -50,7 +52,7 @@ matching_agent.py      LangGraph agent (state, nodes, routing, MatchingAgent wra
 agent_tools/           fs_tools, rag, analysis (scoring, refinement, compare, interview), skills vocabulary
 formatting.py          Markdown renderers for replies
 chat_cli.py / api.py   CLI chat and FastAPI web chat
-demo.py                Scripted demo of all flows
+demo.py                Health check + scripted demo of all 11 flows
 generate_resumes.py    Deterministic synthetic resume generator
 data/resumes/          100 sample resumes
 tests/                 Conversation-flow and API tests

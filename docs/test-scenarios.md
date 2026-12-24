@@ -15,3 +15,19 @@ Automated in [tests/test_conversations.py](../tests/test_conversations.py) (`pyt
 | 9 | HTTP | `/healthz`, `/chat` with `session_id`, `/` | Session continuity through the API |
 
 CI runs the same suite (`_ci-python.yml`) on every pull request.
+
+## Additional demo flows
+
+`python demo.py` also runs these extra use cases (flow numbers 7-11; flows 1-6 mirror scenarios above). They are demonstrations, not pytest cases.
+
+| Flow | Use case | Conversation |
+|---|---|---|
+| 7 | DevOps / cloud hiring | `AWS, Terraform and Docker, 5+ yrs` -> `Also need Kubernetes` -> `Give me the final recommendation` |
+| 8 | Data engineering + comparison | `Python, SQL and AWS, 4+ yrs` -> compare top 3 -> report for the top candidate |
+| 9 | Loosening requirements | strict 12+ yr search -> `Drop the experience bar to 3 years` -> `Make Java nice to have` |
+| 10 | Named-candidate deep dive | report for John Smith -> interview questions -> why John ranked above Jane |
+| 11 | Frontend + help | `React, TypeScript and CSS, 3+ yrs` -> improvement advice -> `help` |
+
+## Application health check
+
+`python demo.py --check-only` runs 8 PASS/FAIL checks (corpus, file tools, path-traversal guard, RAG, requirement extraction, graph compile, end-to-end turn, live HTTP `/healthz` + `/chat` + `/`) and exits 1 on any failure. Use `--no-health-check` to skip it.
