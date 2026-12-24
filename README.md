@@ -10,7 +10,7 @@ The agent is fully deterministic (keyword/skill extraction + a dependency-free T
 pip install -r requirements.txt -r requirements-dev.txt
 python demo.py              # health check + scripted demo: 11 conversation flows with the reasoning trace
 python demo.py --flow 9     # run a single flow (1-11)
-python demo.py --no-trace   # hide the reasoning trace
+python demo.py --verbose    # full replies + reasoning trace (default output is compact)
 python demo.py --check-only # just the application health check (8 checks incl. a live HTTP server; exit code 1 on failure)
 python chat_cli.py --trace  # interactive chat
 python -m pytest -q         # conversation-flow + API tests

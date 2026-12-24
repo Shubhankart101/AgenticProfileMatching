@@ -14,7 +14,7 @@ python demo.py                # health check, then all 6 flows with reasoning tr
 python demo.py --check-only   # health check only (exit code 1 if any check fails)
 python demo.py --no-health-check
 python demo.py --flow 3       # one flow (1-6)
-python demo.py --no-trace     # replies only
+python demo.py --verbose     # full replies + reasoning trace (default output is compact)
 python demo.py --interactive  # chat afterwards
 ```
 

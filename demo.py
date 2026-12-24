@@ -4,7 +4,7 @@
     python demo.py --check-only    # only the application health check (exit code 1 on failure)
     python demo.py --no-health-check
     python demo.py --flow 2        # run a single flow
-    python demo.py --no-trace      # hide the agent reasoning trace
+    python demo.py --verbose       # full replies plus the agent reasoning trace
     python demo.py --interactive   # drop into the chat CLI afterwards
 """
 from __future__ import annotations
@@ -96,16 +96,26 @@ FLOWS: list[tuple[str, list[str]]] = [
 ]
 
 
-def run_flow(number: int, title: str, turns: list[str], show_trace: bool) -> None:
+MAX_REPLY_LINES = 7
+
+
+def _compact(reply: str) -> str:
+    lines = [ln for ln in reply.splitlines() if ln.strip()]
+    if len(lines) <= MAX_REPLY_LINES:
+        return "\n".join(lines)
+    return "\n".join(lines[:MAX_REPLY_LINES] + [f"  ... (+{len(lines) - MAX_REPLY_LINES} more lines, use --verbose)"])
+
+
+def run_flow(number: int, title: str, turns: list[str], verbose: bool) -> None:
     print(f"\n{'=' * 78}\nFLOW {number}: {title}\n{'=' * 78}")
     agent = MatchingAgent(RESUMES)
     for turn in turns:
         shown = turn if "\n" not in turn else turn.splitlines()[0] + " ... (full JD)"
-        print(f"\nyou> {shown}\n")
+        print(f"\nyou> {shown}")
         reply = agent.chat(turn)
-        if show_trace:
-            print("[agent reasoning]\n" + "\n".join(f"  . {t}" for t in agent.trace) + "\n")
-        print(reply)
+        if verbose:
+            print("\n[agent reasoning]\n" + "\n".join(f"  . {t}" for t in agent.trace) + "\n")
+        print(reply if verbose else _compact(reply))
 
 
 def health_check() -> bool:
@@ -226,7 +236,8 @@ def _check_http() -> str:
 def main() -> None:
     ap = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
     ap.add_argument("--flow", type=int, help="Run only this flow number (1-%d)" % len(FLOWS))
-    ap.add_argument("--no-trace", action="store_true")
+    ap.add_argument("--verbose", action="store_true", help="Show full replies and the agent reasoning trace")
+    ap.add_argument("--no-trace", action="store_true", help=argparse.SUPPRESS)
     ap.add_argument("--no-health-check", action="store_true", help="Skip the application health check")
     ap.add_argument("--check-only", action="store_true", help="Run only the health check")
     ap.add_argument("--interactive", action="store_true")
@@ -244,7 +255,7 @@ def main() -> None:
 
     for i, (title, turns) in enumerate(FLOWS, 1):
         if args.flow in (None, i):
-            run_flow(i, title, turns, not args.no_trace)
+            run_flow(i, title, turns, args.verbose and not args.no_trace)
 
     if args.interactive:
         from chat_cli import main as chat_main
