@@ -7,13 +7,13 @@ config:
     lineColor: "#333333"
   flowchart:
     curve: basis
-    nodeSpacing: 90
-    rankSpacing: 90
-    padding: 30
+    nodeSpacing: 60
+    rankSpacing: 35
+    padding: 16
     wrappingWidth: 700
 ---
 flowchart TB
-    START(["<b>START</b><br/>user message"]):::term
+    START(["<b>START</b> - user message"]):::term
 
     PJ["<b>1. parse_jd</b><br/>Classify the intent<br/><i>search · refine · compare · explain<br/>interview · detail · finalize · help</i>"]:::router
 
@@ -30,9 +30,7 @@ flowchart TB
 
     HF["<b>6. human_feedback</b><br/>Compose the reply from stored state<br/><i>comparison · why-ranked · interview questions<br/>candidate report · final recommendation · help</i>"]:::feedback
 
-    END(["<b>END</b><br/>reply sent to user"]):::term
-
-    NOTE["Next user message re-enters at START<br/>state restored by MemorySaver (thread_id)"]:::note
+    END(["<b>END</b> - reply sent<br/><i>next message re-enters at START (state kept by MemorySaver)</i>"]):::term
 
     START --> PJ
     PJ == "search / refine" ==> ER
@@ -40,7 +38,6 @@ flowchart TB
     RC ==> GR
     GR ==> HF
     HF ==> END
-    END -.-> NOTE
 
     PJ -. "follow-up question" .-> HF
     ER -. "nothing understood (clarify)" .-> HF
