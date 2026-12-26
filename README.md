@@ -17,6 +17,28 @@ python -m pytest -q         # conversation-flow + API tests
 uvicorn api:app --reload    # web chat on http://localhost:8000
 ```
 
+### Streamlit and Gradio interfaces
+
+Install the optional UI dependencies:
+
+```powershell
+pip install -r requirements-ui.txt
+```
+
+Launch the API and selected UI together with `demo.py`:
+
+```powershell
+python demo.py --ui streamlit
+# Or:
+python demo.py --ui gradio
+```
+
+Open the UI URL printed by Streamlit or Gradio. `demo.py` starts a local API on
+a free port and configures the frontend to use it; press Ctrl+C to stop both.
+Both UIs show the agent's reasoning trace with each reply. Alternatively, start
+the API and frontend separately if you want to configure the API host yourself
+using `AGENT_API_URL`.
+
 `demo.py` generates 100 synthetic resumes into `data/resumes/` if they are missing (they are also committed; regenerate with `python generate_resumes.py`).
 
 ## Try it
@@ -52,6 +74,9 @@ matching_agent.py      LangGraph agent (state, nodes, routing, MatchingAgent wra
 agent_tools/           fs_tools, rag, analysis (scoring, refinement, compare, interview), skills vocabulary
 formatting.py          Markdown renderers for replies
 chat_cli.py / api.py   CLI chat and FastAPI web chat
+streamlit_app.py       Optional Streamlit frontend for the API
+gradio_app.py          Optional Gradio frontend for the API
+ui_client.py           Shared HTTP client for the UI frontends
 demo.py                Health check + scripted demo of all 11 flows
 generate_resumes.py    Deterministic synthetic resume generator
 data/resumes/          100 sample resumes

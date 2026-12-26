@@ -6,6 +6,8 @@
     python demo.py --flow 2        # run a single flow
     python demo.py --verbose       # full replies plus the agent reasoning trace
     python demo.py --interactive   # drop into the chat CLI afterwards
+    python demo.py --ui streamlit  # launch the Streamlit frontend and API
+    python demo.py --ui gradio     # launch the Gradio frontend and API
 """
 from __future__ import annotations
 
@@ -192,9 +194,7 @@ def health_check() -> bool:
 
 def _check_http() -> str:
     """Start the real FastAPI app with uvicorn on a free port and exercise it over HTTP."""
-    with socket.socket() as s:
-        s.bind(("127.0.0.1", 0))
-        port = s.getsockname()[1]
+    port = _free_port()
     env = {**os.environ, "RESUME_DIR": str(RESUMES)}
     proc = subprocess.Popen(
         [sys.executable, "-m", "uvicorn", "api:app", "--host", "127.0.0.1", "--port", str(port), "--log-level", "warning"],
@@ -231,11 +231,67 @@ def _check_http() -> str:
             proc.wait(timeout=10)
         except subprocess.TimeoutExpired:
             proc.kill()
+            proc.wait()
+
+
+def _free_port() -> int:
+    with socket.socket() as sock:
+        sock.bind(("127.0.0.1", 0))
+        return sock.getsockname()[1]
+
+
+def _run_ui(frontend: str) -> None:
+    """Run the selected UI together with a local API server until it exits."""
+    root = Path(__file__).parent
+    api_url = f"http://127.0.0.1:{_free_port()}"
+    env = {
+        **os.environ,
+        "AGENT_API_URL": api_url,
+        "RESUME_DIR": str(RESUMES),
+    }
+    api_proc = subprocess.Popen(
+        [sys.executable, "-m", "uvicorn", "api:app", "--host", "127.0.0.1",
+         "--port", api_url.rsplit(":", 1)[1], "--log-level", "warning"],
+        cwd=root,
+        env=env,
+    )
+    ui_proc: subprocess.Popen | None = None
+    try:
+        deadline = time.time() + 30
+        while True:
+            try:
+                with urllib.request.urlopen(f"{api_url}/healthz", timeout=2):
+                    break
+            except OSError:
+                if api_proc.poll() is not None:
+                    raise RuntimeError("API server exited before it became ready") from None
+                if time.time() > deadline:
+                    raise RuntimeError("Timed out waiting for the API server") from None
+                time.sleep(0.3)
+
+        if frontend == "streamlit":
+            command = [sys.executable, "-m", "streamlit", "run", "streamlit_app.py"]
+        else:
+            command = [sys.executable, "gradio_app.py"]
+        print(f"API running at {api_url}; launching {frontend}. Press Ctrl+C to stop.", flush=True)
+        ui_proc = subprocess.Popen(command, cwd=root, env=env)
+        return_code = ui_proc.wait()
+        if return_code:
+            raise SystemExit(return_code)
+    finally:
+        for proc in (ui_proc, api_proc):
+            if proc is not None and proc.poll() is None:
+                proc.terminate()
+                try:
+                    proc.wait(timeout=10)
+                except subprocess.TimeoutExpired:
+                    proc.kill()
 
 
 def main() -> None:
     ap = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
     ap.add_argument("--flow", type=int, help="Run only this flow number (1-%d)" % len(FLOWS))
+    ap.add_argument("--ui", choices=("streamlit", "gradio"), help="Launch a frontend and its local API server")
     ap.add_argument("--verbose", action="store_true", help="Show full replies and the agent reasoning trace")
     ap.add_argument("--no-trace", action="store_true", help=argparse.SUPPRESS)
     ap.add_argument("--no-health-check", action="store_true", help="Skip the application health check")
@@ -246,6 +302,10 @@ def main() -> None:
     if not RESUMES.exists() or not any(RESUMES.glob("*.txt")):
         print(f"Generating sample resumes in {RESUMES} ...")
         generate(RESUMES)
+
+    if args.ui:
+        _run_ui(args.ui)
+        return
 
     healthy = True
     if not args.no_health_check or args.check_only:

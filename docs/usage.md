@@ -37,6 +37,32 @@ curl -X POST localhost:8000/chat -H "Content-Type: application/json" `
 
 Reuse the returned `session_id` in later requests to continue the conversation. `GET /healthz` is the liveness endpoint.
 
+## Streamlit and Gradio frontends
+
+Install the optional UI dependencies with `pip install -r requirements-ui.txt`.
+`demo.py` can start the API and either frontend together:
+
+```powershell
+python demo.py --ui streamlit
+# Or:
+python demo.py --ui gradio
+```
+
+Open the frontend URL printed in the terminal. Press Ctrl+C to stop both
+processes. To start them independently instead:
+
+```powershell
+uvicorn api:app --reload
+streamlit run streamlit_app.py
+# Or:
+python gradio_app.py
+```
+
+Both frontends use the FastAPI `/chat` endpoint and maintain the conversation's
+session ID; each reply also includes the agent's reasoning trace. Set
+`AGENT_API_URL` before launching a frontend independently to point it at a
+different API host.
+
 ## What you can say
 
 | Intent | Examples |
